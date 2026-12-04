@@ -18,22 +18,18 @@ from qiskit_nature.second_q.operators import FermionicOp
 from ci_utils import state_energies
 from ss_vqe import SS_VQE
 
-
 def _mr_singles(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int], tuple[int]]]:
     holes = sorted(set(inactive_occ) | set(active_occ))
     particles = sorted(set(active_virt) | set(inactive_virt))
     return [((i,), (a,)) for i in holes for a in particles if (i < n) == (a < n)]
-
 
 def _mr_doubles(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int, int], tuple[int, int]]]:
     holes = sorted(set(inactive_occ) | set(active_occ))
     particles = sorted(set(active_virt) | set(inactive_virt))
     return [((i, j), (a, b)) for i, j in combinations(holes, 2) for a, b in combinations(particles, 2) if ((i < n) + (j < n)) == ((a < n) + (b < n))]
 
-
 def _mr_clusters(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[Any]:
     return [*_mr_singles(n, inactive_occ, active_occ, active_virt, inactive_virt), *_mr_doubles(n, inactive_occ, active_occ, active_virt, inactive_virt)]
-
 
 def _sh_excitations(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int, int], tuple[int, int]]]:
     """Opposite-spin (OP) and parallel-spin (SS) hole scatterers with contractible hole m in active_occ."""
@@ -48,7 +44,6 @@ def _sh_excitations(n: int, inactive_occ: list[int], active_occ: list[int], acti
     ss_bb = [((i, j), (a, m)) for i, j in combinations(occ_b, 2) for a in vir_b for m in cso_b]
     return op_pairs + ss_aa + ss_bb
 
-
 def _sp_excitations(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int, int], tuple[int, int]]]:
     """Opposite-spin (OP) and parallel-spin (SS) particle scatterers with contractible particle e in active_virt."""
     occ_a = [p for p in sorted(set(inactive_occ)) if p < n]
@@ -61,7 +56,6 @@ def _sp_excitations(n: int, inactive_occ: list[int], active_occ: list[int], acti
     ss_aa = [((i, e), (a, b)) for i in occ_a for e in cso_a for a, b in combinations(vir_a, 2)]
     ss_bb = [((i, e), (a, b)) for i in occ_b for e in cso_b for a, b in combinations(vir_b, 2)]
     return op_pairs + ss_aa + ss_bb
-
 
 def build_operator_pools(num_spatial_orbitals: int, num_particles: tuple[int, int], mapper: Any, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> dict[str, list[Any]]:
     hf_ref = HartreeFock(num_spatial_orbitals, num_particles, mapper)
@@ -76,7 +70,6 @@ def build_operator_pools(num_spatial_orbitals: int, num_particles: tuple[int, in
     sp_ex, sp_p = _build_ucc(_sp_excitations)
     return {"cluster_excitations": c_ex, "cluster_paulis": c_p, "sh_excitations": sh_ex, "sh_paulis": sh_p, "sp_excitations": sp_ex, "sp_paulis": sp_p}
 
-
 def _screen_worker(args: tuple[Any, ...]) -> tuple[int, float, np.ndarray, np.ndarray, np.ndarray]:
     item_id, hamiltonian, ansatze, init_pt, baseline_energies, shift, weights, s_weights = args
     estimator = StatevectorEstimator()
@@ -88,7 +81,6 @@ def _screen_worker(args: tuple[Any, ...]) -> tuple[int, float, np.ndarray, np.nd
     delta_energies = energies - baseline_energies
     score = float(np.dot(s_weights, np.abs(delta_energies)))
     return item_id, score, opt, energies, delta_energies
-
 
 def _run_pool_screen(work_args: Sequence[tuple[Any, ...]], total_count: int, base_done: int, label: str, n_workers: int, mp_ctx: Any, log_fn: Callable[[str], None], on_item: Callable[[tuple[int, float, np.ndarray, np.ndarray, np.ndarray]], None], on_checkpoint: Callable[[], None] | None = None, checkpoint_interval: float = 60.0) -> None:
     workers = min(n_workers, max(1, len(work_args)))
@@ -103,7 +95,6 @@ def _run_pool_screen(work_args: Sequence[tuple[Any, ...]], total_count: int, bas
             if on_checkpoint is not None and (perf_counter() - last_chk) >= checkpoint_interval:
                 on_checkpoint()
                 last_chk = perf_counter()
-
 
 def screen_cluster_pool(cluster_paulis: list[Any], cluster_excitations: list[Any], init_states: list[QuantumCircuit], qubit_op: Any, shift: float, weights: np.ndarray, screening_weights: np.ndarray, initial_energies: np.ndarray, threshold_c: float, n_workers: int, mp_ctx: Any, log_fn: Callable[[str], None]) -> tuple[list[tuple[float, int, str, float, np.ndarray]], list[dict[str, Any]]]:
     n_c = len(cluster_paulis)
@@ -121,7 +112,6 @@ def screen_cluster_pool(cluster_paulis: list[Any], cluster_excitations: list[Any
     cluster_screen = sorted([(score, idx, c_type, theta, energies) for idx, score, c_type, theta, energies, _ in c_raw if score > threshold_c], key=lambda item: item[0], reverse=True)
     cluster_data = [{"operator_id": idx, "type": c_type, "excitation": str(cluster_excitations[idx]), "optimal_theta": theta, "optimal_cost": float(np.dot(weights, energies)), "state_energies": energies.tolist(), "delta_energies": delta.tolist(), "screening_score": score, "threshold": float(threshold_c), "selected": bool(score > threshold_c)} for idx, score, c_type, theta, energies, delta in c_raw]
     return cluster_screen, cluster_data
-
 
 def build_s_candidates(cluster_screen: list[tuple[float, int, str, float, np.ndarray]], cluster_excitations: list[Any], sh_excitations: list[Any], sp_excitations: list[Any], active_orbitals: list[int]) -> list[tuple[Any, ...]]:
     """Exact CSO commutativity matching on screened Double clusters only."""
@@ -148,7 +138,6 @@ def build_s_candidates(cluster_screen: list[tuple[float, int, str, float, np.nda
                     s_candidates.append((len(s_candidates), rank, c_idx, "p", j, theta_c, e_c))
                     sp_seen.add(j)
     return s_candidates
-
 
 def screen_s_pool(s_candidates: list[tuple[Any, ...]], cluster_paulis: list[Any], sh_paulis: list[Any], sp_paulis: list[Any], sh_excitations: list[Any], sp_excitations: list[Any], num_spatial_orbitals: int, init_states: list[QuantumCircuit], qubit_op: Any, shift: float, weights: np.ndarray, screening_weights: np.ndarray, threshold_s: float, n_workers: int, mp_ctx: Any, log_fn: Callable[[str], None], cached_results: dict[int, tuple[float, float, float, np.ndarray, np.ndarray]] | None = None, checkpoint_fn: Callable[[dict[int, Any]], None] | None = None, checkpoint_interval: float = 60.0) -> tuple[dict[int, list[tuple[Any, ...]]], list[dict[str, Any]]]:
     n_s = len(s_candidates)
@@ -183,7 +172,6 @@ def screen_s_pool(s_candidates: list[tuple[Any, ...]], cluster_paulis: list[Any]
         s_by_rank[rank] = [(p, ex, lbl, th_c, th_s) for _, p, ex, lbl, th_c, th_s in items]
     return s_by_rank, s_data
 
-
 def assemble_screened_ansatz(cluster_screen: list[tuple[float, int, str, float, np.ndarray]], cluster_excitations: list[Any], cluster_paulis: list[Any], s_by_rank: dict[int, list[tuple[Any, ...]]], init_states: list[QuantumCircuit]) -> tuple[list[Any], list[dict[str, Any]], np.ndarray, list[EvolvedOperatorAnsatz]]:
     """Build screened cluster + scatterer sequence, adaptive 1P/2P parameters, and EvolvedOperatorAnsatz circuits."""
     final_paulis: list[Any] = []
@@ -209,7 +197,6 @@ def assemble_screened_ansatz(cluster_screen: list[tuple[float, int, str, float, 
     initial_point = np.asarray(final_opt_t, dtype=np.float64)
     final_ansatze = [EvolvedOperatorAnsatz(final_paulis, initial_state=ref) for ref in init_states]
     return final_paulis, final_op_info, initial_point, final_ansatze
-
 
 def resolve_final_paulis(final_op_info: list[dict[str, Any]], pools: dict[str, list[Any]], num_particles: tuple[int, int], num_spatial_orbitals: int, mapper: Any) -> list[Any]:
     """Reconstruct Pauli generators for checkpointed final_op_info records."""
