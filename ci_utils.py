@@ -327,11 +327,11 @@ def transform_to_no_basis(dets: list[int], sci_vecs: np.ndarray, sci_energies: n
     order = np.argsort(evals)[::-1]
     noons = np.clip(evals[order], 0.0, 2.0)
     u = evecs[:, order]
-
-    oi_sp = [p for p, n in enumerate(noons) if n > occ_threshold]
-    oa_sp = [p for p, n in enumerate(noons) if 1.0 <= n <= occ_threshold]
-    va_sp = [p for p, n in enumerate(noons) if virt_threshold <= n < 1.0]
-    vi_sp = [p for p, n in enumerate(noons) if n < virt_threshold]
+    e_bar = 1e-7
+    oi_sp = [p for p, n in enumerate(noons) if n > occ_threshold - e_bar]
+    oa_sp = [p for p, n in enumerate(noons) if 1.0 - e_bar < n <= occ_threshold - e_bar]
+    va_sp = [p for p, n in enumerate(noons) if virt_threshold - e_bar < n <= 1.0 - e_bar]
+    vi_sp = [p for p, n in enumerate(noons) if n <= virt_threshold - e_bar]
 
     inactive_occ = oi_sp + [p + m for p in oi_sp]
     active_occ = oa_sp + [p + m for p in oa_sp]

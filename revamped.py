@@ -30,7 +30,6 @@ warnings.filterwarnings("ignore")
 
 _STAGE_ORDER = ["HF_SOLVER", "initialize_states", "compute_1rdm", "compute_exact_spectrum", "pool_creator", "screen_clusters", "screener", "ansatz_assembler", "final_vqe_runner"]
 
-
 class ss_compass_vqe:
     _CHK_SCALARS = ("hf_energy", "nuclear_repulsion", "shift", "best_cost")
     _CHK_INTS = ("n_electrons", "num_spatial_orbitals", "num_spin_orbitals", "ncore", "vqe_eval_count")

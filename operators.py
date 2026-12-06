@@ -18,31 +18,27 @@ from qiskit_nature.second_q.operators import FermionicOp
 from ci_utils import state_energies
 from ss_vqe import SS_VQE
 
-def _mr_singles(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int], tuple[int]]]:
-    holes = sorted(set(inactive_occ) | set(active_occ))
-    particles = sorted(set(active_virt) | set(inactive_virt))
-    return [((i,), (a,)) for i in holes for a in particles if (i < n) == (a < n)]
-
-def _mr_doubles(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int, int], tuple[int, int]]]:
-    holes = sorted(set(inactive_occ) | set(active_occ))
-    particles = sorted(set(active_virt) | set(inactive_virt))
-    return [((i, j), (a, b)) for i, j in combinations(holes, 2) for a, b in combinations(particles, 2) if ((i < n) + (j < n)) == ((a < n) + (b < n))]
-
 def _mr_clusters(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[Any]:
-    return [*_mr_singles(n, inactive_occ, active_occ, active_virt, inactive_virt), *_mr_doubles(n, inactive_occ, active_occ, active_virt, inactive_virt)]
+    holes = sorted(set(inactive_occ) | set(active_occ))
+    particles = sorted(set(active_virt) | set(inactive_virt))
+    singles_n = [((i,), (a,)) for i in holes for a in particles if (i < n) == (a < n)]
+    singles_un = [((i,), (a,)) for sub in (active_occ, active_virt) for i, a in combinations(sorted(sub), 2) if (i < n) == (a < n)]
+    doubles_n = [((i, j), (a, b)) for i, j in combinations(holes, 2) for a, b in combinations(particles, 2) if ((i < n) + (j < n)) == ((a < n) + (b < n))]
+    doubles_un = [((i, j), (a, b)) for sub in (active_occ, active_virt) for i, j in combinations(sorted(sub), 2) 
+                  for a, b in combinations(sorted(sub), 2) if i < a and len({i, j, a, b}) == 4 and ((i < n) + (j < n)) == ((a < n) + (b < n))]
+    return singles_n + singles_un + doubles_n + doubles_un
 
 def _sh_excitations(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int, int], tuple[int, int]]]:
     """Opposite-spin (OP) and parallel-spin (SS) hole scatterers with contractible hole m in active_occ."""
-    occ_a = [p for p in sorted(set(inactive_occ)) if p < n]
-    occ_b = [p for p in sorted(set(inactive_occ)) if p >= n]
-    vir_a = [p for p in sorted(set(inactive_virt)) if p < n]
-    vir_b = [p for p in sorted(set(inactive_virt)) if p >= n]
+    occ_a = [p for p in sorted(set(inactive_occ)|set(active_occ)) if p < n]
+    occ_b = [p for p in sorted(set(inactive_occ)|set(active_occ)) if p >= n]
+    vir_a = [p for p in sorted(set(inactive_virt)|set(active_virt)) if p < n]
+    vir_b = [p for p in sorted(set(inactive_virt)|set(active_virt)) if p >= n]
     cso_a = [p for p in sorted(set(active_occ)) if p < n]
     cso_b = [p for p in sorted(set(active_occ)) if p >= n]
-    op_pairs = [pair for i in occ_a for j in occ_b for a in vir_a for m in cso_b for pair in (((i, j), (a, m)), ((i + n, j - n), (a + n, m - n)))]
-    ss_aa = [((i, j), (a, m)) for i, j in combinations(occ_a, 2) for a in vir_a for m in cso_a]
-    ss_bb = [((i, j), (a, m)) for i, j in combinations(occ_b, 2) for a in vir_b for m in cso_b]
-    return op_pairs + ss_aa + ss_bb
+    op_pairs = [pair for i in occ_a for j in occ_b for a in vir_a for m in cso_b for pair in (((i, j), (a, m)), ((i + n, j - n), (a + n, m - n))) if m !=j ]
+    ss_pairs = [pair for i, j in combinations(occ_a, 2) for a in vir_a for m in cso_a for pair in (((i, j), (a, m)),((i+n,j+n),(a+n,m+n))) if m != i and m != j]
+    return op_pairs + ss_pairs
 
 def _sp_excitations(n: int, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> list[tuple[tuple[int, int], tuple[int, int]]]:
     """Opposite-spin (OP) and parallel-spin (SS) particle scatterers with contractible particle e in active_virt."""
@@ -52,10 +48,9 @@ def _sp_excitations(n: int, inactive_occ: list[int], active_occ: list[int], acti
     vir_b = [p for p in sorted(set(inactive_virt)) if p >= n]
     cso_a = [p for p in sorted(set(active_virt)) if p < n]
     cso_b = [p for p in sorted(set(active_virt)) if p >= n]
-    op_pairs = [pair for i in occ_a for e in cso_b for a in vir_a for b in vir_b for pair in (((i, e), (a, b)), ((i + n, e - n), (a + n, b - n)))]
-    ss_aa = [((i, e), (a, b)) for i in occ_a for e in cso_a for a, b in combinations(vir_a, 2)]
-    ss_bb = [((i, e), (a, b)) for i in occ_b for e in cso_b for a, b in combinations(vir_b, 2)]
-    return op_pairs + ss_aa + ss_bb
+    op_pairs = [pair for i in occ_a for e in cso_b for a in vir_a for b in vir_b for pair in (((i, e), (a, b)), ((i + n, e - n), (a + n, b - n))) if e != b]
+    ss_pairs = [pair for i in occ_a for e in cso_a for a, b in combinations(vir_a, 2) for pair in (((i, e), (a, b)),((i+n,e+n),(a+n,b+n))) if e != a and e != b]
+    return op_pairs + ss_pairs
 
 def build_operator_pools(num_spatial_orbitals: int, num_particles: tuple[int, int], mapper: Any, inactive_occ: list[int], active_occ: list[int], active_virt: list[int], inactive_virt: list[int]) -> dict[str, list[Any]]:
     hf_ref = HartreeFock(num_spatial_orbitals, num_particles, mapper)
