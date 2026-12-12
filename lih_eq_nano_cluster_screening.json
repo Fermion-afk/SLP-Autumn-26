@@ -1,0 +1,1842 @@
+[
+  {
+    "operator_id": 0,
+    "type": "Single",
+    "excitation": "((0,), (2,))",
+    "optimal_theta": 0.001426328922439219,
+    "optimal_cost": -13.639707904919893,
+    "state_energies": [
+      -7.862019627550695,
+      -7.732389942801473,
+      -7.732399155517043
+    ],
+    "delta_energies": [
+      4.232576399587629e-06,
+      -9.239601787669471e-06,
+      -1.8452317332773305e-05
+    ],
+    "screening_score": 1.3750777548729964e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 1,
+    "type": "Single",
+    "excitation": "((0,), (3,))",
+    "optimal_theta": 0.0036962005357579616,
+    "optimal_cost": -13.639760690650476,
+    "state_energies": [
+      -7.861989474638155,
+      -7.732472514973735,
+      -7.732508391686824
+    ],
+    "delta_energies": [
+      3.438548893974769e-05,
+      -9.181177405004348e-05,
+      -0.00012768848711353087
+    ],
+    "screening_score": 0.0001090039460110739,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 2,
+    "type": "Single",
+    "excitation": "((0,), (4,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 3,
+    "type": "Single",
+    "excitation": "((0,), (5,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 4,
+    "type": "Single",
+    "excitation": "((1,), (2,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 5,
+    "type": "Single",
+    "excitation": "((1,), (3,))",
+    "optimal_theta": -0.0852034238255068,
+    "optimal_cost": -13.644618045656474,
+    "state_energies": [
+      -7.858423216926595,
+      -7.741880768289373,
+      -7.732376695717995
+    ],
+    "delta_energies": [
+      0.003600643200499576,
+      -0.009500065089687482,
+      4.00748171536236e-06
+    ],
+    "screening_score": 0.004740636354164771,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 6,
+    "type": "Single",
+    "excitation": "((1,), (4,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 7,
+    "type": "Single",
+    "excitation": "((1,), (5,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 8,
+    "type": "Single",
+    "excitation": "((6,), (8,))",
+    "optimal_theta": 0.0012701590203564347,
+    "optimal_cost": -13.639706436050956,
+    "state_energies": [
+      -7.862020503665506,
+      -7.732389144246752,
+      -7.732380753488907
+    ],
+    "delta_energies": [
+      3.356461588666093e-06,
+      -8.44104706665405e-06,
+      -5.028919680682975e-08
+    ],
+    "screening_score": 4.236864106551585e-06,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 9,
+    "type": "Single",
+    "excitation": "((6,), (9,))",
+    "optimal_theta": 0.003511578245086065,
+    "optimal_cost": -13.639754856786096,
+    "state_energies": [
+      -7.86199282389106,
+      -7.73246947000476,
+      -7.732435342474953
+    ],
+    "delta_energies": [
+      3.103623603450956e-05,
+      -8.876680507441392e-05,
+      -5.4639275242962526e-05
+    ],
+    "screening_score": 7.130039853369636e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 10,
+    "type": "Single",
+    "excitation": "((6,), (10,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 11,
+    "type": "Single",
+    "excitation": "((6,), (11,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 12,
+    "type": "Single",
+    "excitation": "((7,), (8,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 13,
+    "type": "Single",
+    "excitation": "((7,), (9,))",
+    "optimal_theta": -0.09545078253992642,
+    "optimal_cost": -13.646314981024185,
+    "state_energies": [
+      -7.857507829930097,
+      -7.742710812520564,
+      -7.7535933477836005
+    ],
+    "delta_energies": [
+      0.004516030196997534,
+      -0.010330109320879188,
+      -0.021212644583890494
+    ],
+    "screening_score": 0.01565993787559883,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 14,
+    "type": "Single",
+    "excitation": "((7,), (10,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 15,
+    "type": "Single",
+    "excitation": "((7,), (11,))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 16,
+    "type": "Double",
+    "excitation": "((0, 1), (2, 3))",
+    "optimal_theta": 0.0002914080894510914,
+    "optimal_cost": -13.639702472225514,
+    "state_energies": [
+      -7.862024323420932,
+      -7.732380572929714,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -4.6329383707188754e-07,
+      1.3026997081055924e-07,
+      0.0
+    ],
+    "screening_score": 6.907715225346386e-08,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 17,
+    "type": "Double",
+    "excitation": "((0, 1), (2, 4))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 18,
+    "type": "Double",
+    "excitation": "((0, 1), (2, 5))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 19,
+    "type": "Double",
+    "excitation": "((0, 1), (3, 4))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 20,
+    "type": "Double",
+    "excitation": "((0, 1), (3, 5))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 21,
+    "type": "Double",
+    "excitation": "((0, 1), (4, 5))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 22,
+    "type": "Double",
+    "excitation": "((0, 6), (2, 8))",
+    "optimal_theta": -0.004116574711843695,
+    "optimal_cost": -13.639777773471613,
+    "state_energies": [
+      -7.86211455464628,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -9.069451918541915e-05,
+      0.0,
+      0.0
+    ],
+    "screening_score": 8.979655364892986e-07,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 23,
+    "type": "Double",
+    "excitation": "((0, 6), (2, 9))",
+    "optimal_theta": -8.135618698391071e-05,
+    "optimal_cost": -13.639702245452611,
+    "state_energies": [
+      -7.86202389799126,
+      -7.732380722334809,
+      -7.7323807421706485
+    ],
+    "delta_energies": [
+      -3.786416513662516e-08,
+      -1.9135123707769708e-08,
+      -3.89709384762682e-08
+    ],
+    "screening_score": 2.914027004295565e-08,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 24,
+    "type": "Double",
+    "excitation": "((0, 6), (2, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 25,
+    "type": "Double",
+    "excitation": "((0, 6), (2, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 26,
+    "type": "Double",
+    "excitation": "((0, 6), (3, 8))",
+    "optimal_theta": -8.123080598031196e-05,
+    "optimal_cost": -13.639702242205145,
+    "state_energies": [
+      -7.86202389799172,
+      -7.732380722334484,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -3.7864625213046565e-08,
+      -1.9134798634468098e-08,
+      0.0
+    ],
+    "screening_score": 9.847569870657935e-09,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 27,
+    "type": "Double",
+    "excitation": "((0, 6), (3, 9))",
+    "optimal_theta": -0.00130719923990446,
+    "optimal_cost": -13.63972077259826,
+    "state_energies": [
+      -7.86203422582964,
+      -7.7323915466257,
+      -7.732391546625727
+    ],
+    "delta_energies": [
+      -1.0365702545200861e-05,
+      -1.0843426014872648e-05,
+      -1.0843426016649005e-05
+    ],
+    "screening_score": 1.0838696080408747e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 28,
+    "type": "Double",
+    "excitation": "((0, 6), (3, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 29,
+    "type": "Double",
+    "excitation": "((0, 6), (3, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 30,
+    "type": "Double",
+    "excitation": "((0, 6), (4, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 31,
+    "type": "Double",
+    "excitation": "((0, 6), (4, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 32,
+    "type": "Double",
+    "excitation": "((0, 6), (4, 10))",
+    "optimal_theta": -0.0018275657119405419,
+    "optimal_cost": -13.63973382850196,
+    "state_energies": [
+      -7.862041880188335,
+      -7.732398830921832,
+      -7.732398830921849
+    ],
+    "delta_energies": [
+      -1.8020061240520135e-05,
+      -1.8127722146488168e-05,
+      -1.812772213938274e-05
+    ],
+    "screening_score": 1.812665619340659e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 33,
+    "type": "Double",
+    "excitation": "((0, 6), (4, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 34,
+    "type": "Double",
+    "excitation": "((0, 6), (5, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 35,
+    "type": "Double",
+    "excitation": "((0, 6), (5, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 36,
+    "type": "Double",
+    "excitation": "((0, 6), (5, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 37,
+    "type": "Double",
+    "excitation": "((0, 6), (5, 11))",
+    "optimal_theta": -0.0018275657119405408,
+    "optimal_cost": -13.63973382850196,
+    "state_energies": [
+      -7.862041880188333,
+      -7.732398830921832,
+      -7.732398830921851
+    ],
+    "delta_energies": [
+      -1.802006123874378e-05,
+      -1.8127722146488168e-05,
+      -1.8127722141159097e-05
+    ],
+    "screening_score": 1.8126656194268386e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 38,
+    "type": "Double",
+    "excitation": "((0, 7), (2, 8))",
+    "optimal_theta": 9.038108755253182e-05,
+    "optimal_cost": -13.639702210214148,
+    "state_energies": [
+      -7.862023878616967,
+      -7.7323807033200405,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -1.8489872743998603e-08,
+      -1.2035528129672457e-10,
+      0.0
+    ],
+    "screening_score": 2.426498693944043e-10,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 39,
+    "type": "Double",
+    "excitation": "((0, 7), (2, 9))",
+    "optimal_theta": -5.9141396097601857e-05,
+    "optimal_cost": -13.639702203077091,
+    "state_energies": [
+      -7.862023870244422,
+      -7.732380703199685,
+      -7.732380702484028
+    ],
+    "delta_energies": [
+      -1.0117327420289257e-08,
+      0.0,
+      7.156817360964851e-10
+    ],
+    "screening_score": 4.5446944777340113e-10,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 40,
+    "type": "Double",
+    "excitation": "((0, 7), (2, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 41,
+    "type": "Double",
+    "excitation": "((0, 7), (2, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 42,
+    "type": "Double",
+    "excitation": "((0, 7), (3, 8))",
+    "optimal_theta": -0.00035030544809489596,
+    "optimal_cost": -13.639702590614375,
+    "state_energies": [
+      -7.8620244841613625,
+      -7.732380554255916,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -6.24034267815432e-07,
+      1.489437693180662e-07,
+      0.0
+    ],
+    "screening_score": 7.991309637345288e-08,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 43,
+    "type": "Double",
+    "excitation": "((0, 7), (3, 9))",
+    "optimal_theta": -0.0003628493607450127,
+    "optimal_cost": -13.639702720879253,
+    "state_energies": [
+      -7.862024213263761,
+      -7.732380934851039,
+      -7.7323811694030455
+    ],
+    "delta_energies": [
+      -3.5313666657543763e-07,
+      -2.3165135409897175e-07,
+      -4.662033354918549e-07
+    ],
+    "screening_score": 3.4896902124868086e-07,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 44,
+    "type": "Double",
+    "excitation": "((0, 7), (3, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 45,
+    "type": "Double",
+    "excitation": "((0, 7), (3, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 46,
+    "type": "Double",
+    "excitation": "((0, 7), (4, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 47,
+    "type": "Double",
+    "excitation": "((0, 7), (4, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 48,
+    "type": "Double",
+    "excitation": "((0, 7), (4, 10))",
+    "optimal_theta": -0.0031020814968869353,
+    "optimal_cost": -13.639733456999089,
+    "state_energies": [
+      -7.862048202472583,
+      -7.73239166252607,
+      -7.732402834002525
+    ],
+    "delta_energies": [
+      -2.434234548864822e-05,
+      -1.0959326385062695e-05,
+      -2.213080281521229e-05
+    ],
+    "screening_score": 1.662226540101384e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 49,
+    "type": "Double",
+    "excitation": "((0, 7), (4, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 50,
+    "type": "Double",
+    "excitation": "((0, 7), (5, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 51,
+    "type": "Double",
+    "excitation": "((0, 7), (5, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 52,
+    "type": "Double",
+    "excitation": "((0, 7), (5, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 53,
+    "type": "Double",
+    "excitation": "((0, 7), (5, 11))",
+    "optimal_theta": -0.0031020814968866304,
+    "optimal_cost": -13.639733456999085,
+    "state_energies": [
+      -7.862048202472583,
+      -7.7323916625260685,
+      -7.7324028340025235
+    ],
+    "delta_energies": [
+      -2.434234548864822e-05,
+      -1.0959326383286339e-05,
+      -2.2130802813435935e-05
+    ],
+    "screening_score": 1.6622265399255067e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 54,
+    "type": "Double",
+    "excitation": "((1, 6), (2, 8))",
+    "optimal_theta": 9.043945257052139e-05,
+    "optimal_cost": -13.639702210234226,
+    "state_energies": [
+      -7.862023878616889,
+      -7.732380703320122,
+      -7.732380703440593
+    ],
+    "delta_energies": [
+      -1.848979458429767e-08,
+      -1.2043699371133698e-10,
+      -2.4088286920687096e-10
+    ],
+    "screening_score": 3.619384923782977e-10,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 55,
+    "type": "Double",
+    "excitation": "((1, 6), (2, 9))",
+    "optimal_theta": -0.0003503054480955678,
+    "optimal_cost": -13.639702590614379,
+    "state_energies": [
+      -7.862024484161364,
+      -7.732380554255919,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -6.240342695917889e-07,
+      1.489437657653525e-07,
+      0.0
+    ],
+    "screening_score": 7.991309463227143e-08,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 56,
+    "type": "Double",
+    "excitation": "((1, 6), (2, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 57,
+    "type": "Double",
+    "excitation": "((1, 6), (2, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 58,
+    "type": "Double",
+    "excitation": "((1, 6), (3, 8))",
+    "optimal_theta": -6.156562433394173e-05,
+    "optimal_cost": -13.639702202921413,
+    "state_energies": [
+      -7.862023870270931,
+      -7.732380703199685,
+      -7.732380700350812
+    ],
+    "delta_energies": [
+      -1.0143835993403627e-08,
+      0.0,
+      2.8488980063912095e-09
+    ],
+    "screening_score": 1.5107795674550901e-09,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 59,
+    "type": "Double",
+    "excitation": "((1, 6), (3, 9))",
+    "optimal_theta": -0.0003605827782658479,
+    "optimal_cost": -13.63970268204823,
+    "state_energies": [
+      -7.862024213507527,
+      -7.7323809346303785,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -3.5338043247179485e-07,
+      -2.314306932760246e-07,
+      0.0
+    ],
+    "screening_score": 1.1806846629973292e-07,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 60,
+    "type": "Double",
+    "excitation": "((1, 6), (3, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 61,
+    "type": "Double",
+    "excitation": "((1, 6), (3, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 62,
+    "type": "Double",
+    "excitation": "((1, 6), (4, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 63,
+    "type": "Double",
+    "excitation": "((1, 6), (4, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 64,
+    "type": "Double",
+    "excitation": "((1, 6), (4, 10))",
+    "optimal_theta": -0.0031137278603918465,
+    "optimal_cost": -13.639731613171492,
+    "state_energies": [
+      -7.8620482088794,
+      -7.732391656612973,
+      -7.73238070313418
+    ],
+    "delta_energies": [
+      -2.434875230505895e-05,
+      -1.095341328749555e-05,
+      6.552980380547524e-11
+    ],
+    "screening_score": 5.663591021485413e-06,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 65,
+    "type": "Double",
+    "excitation": "((1, 6), (4, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 66,
+    "type": "Double",
+    "excitation": "((1, 6), (5, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 67,
+    "type": "Double",
+    "excitation": "((1, 6), (5, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 68,
+    "type": "Double",
+    "excitation": "((1, 6), (5, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 69,
+    "type": "Double",
+    "excitation": "((1, 6), (5, 11))",
+    "optimal_theta": -0.003113727860391971,
+    "optimal_cost": -13.639731613171488,
+    "state_energies": [
+      -7.862048208879398,
+      -7.732391656612969,
+      -7.732380703134182
+    ],
+    "delta_energies": [
+      -2.4348752303282595e-05,
+      -1.0953413283942837e-05,
+      6.552802744863584e-11
+    ],
+    "screening_score": 5.663591018829672e-06,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 70,
+    "type": "Double",
+    "excitation": "((1, 7), (2, 8))",
+    "optimal_theta": -0.05054433978310562,
+    "optimal_cost": -13.641009632949173,
+    "state_energies": [
+      -7.863592871315272,
+      -7.732380625657938,
+      -7.732380625657966
+    ],
+    "delta_energies": [
+      -0.0015690111881774271,
+      7.754174724539098e-08,
+      7.75417436926773e-08
+    ],
+    "screening_score": 1.561153824479535e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 71,
+    "type": "Double",
+    "excitation": "((1, 7), (2, 9))",
+    "optimal_theta": 0.07129737592837254,
+    "optimal_cost": -13.64288806796685,
+    "state_energies": [
+      -7.8658467299206825,
+      -7.732380881319567,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -0.003822869793587813,
+      -1.7811988151095193e-07,
+      0.0
+    ],
+    "screening_score": 3.7938374135280796e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 72,
+    "type": "Double",
+    "excitation": "((1, 7), (2, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 73,
+    "type": "Double",
+    "excitation": "((1, 7), (2, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 74,
+    "type": "Double",
+    "excitation": "((1, 7), (3, 8))",
+    "optimal_theta": 0.07129759316249372,
+    "optimal_cost": -13.642888097729177,
+    "state_energies": [
+      -7.865846729920295,
+      -7.732380881319915,
+      -7.732381060348017
+    ],
+    "delta_energies": [
+      -0.0038228697932005673,
+      -1.7812022967689245e-07,
+      -3.571483073727677e-07
+    ],
+    "screening_score": 3.811518039656486e-05,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 75,
+    "type": "Double",
+    "excitation": "((1, 7), (3, 9))",
+    "optimal_theta": -0.1002313165769344,
+    "optimal_cost": -13.648574536432962,
+    "state_energies": [
+      -7.872670670199899,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -0.010646810072804769,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0001054139611168789,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 76,
+    "type": "Double",
+    "excitation": "((1, 7), (3, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 77,
+    "type": "Double",
+    "excitation": "((1, 7), (3, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 78,
+    "type": "Double",
+    "excitation": "((1, 7), (4, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 79,
+    "type": "Double",
+    "excitation": "((1, 7), (4, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 80,
+    "type": "Double",
+    "excitation": "((1, 7), (4, 10))",
+    "optimal_theta": -0.035113951609947236,
+    "optimal_cost": -13.640386418388426,
+    "state_energies": [
+      -7.862844944325341,
+      -7.732380688855241,
+      -7.7323806888552715
+    ],
+    "delta_energies": [
+      -0.0008210841982467798,
+      1.434444385495226e-08,
+      1.4344438525881742e-08
+    ],
+    "screening_score": 8.143748934315065e-06,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 81,
+    "type": "Double",
+    "excitation": "((1, 7), (4, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 82,
+    "type": "Double",
+    "excitation": "((1, 7), (5, 8))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 83,
+    "type": "Double",
+    "excitation": "((1, 7), (5, 9))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 84,
+    "type": "Double",
+    "excitation": "((1, 7), (5, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 85,
+    "type": "Double",
+    "excitation": "((1, 7), (5, 11))",
+    "optimal_theta": -0.0351139516099476,
+    "optimal_cost": -13.640386418388426,
+    "state_energies": [
+      -7.862844944325341,
+      -7.732380688855241,
+      -7.7323806888552715
+    ],
+    "delta_energies": [
+      -0.0008210841982467798,
+      1.434444385495226e-08,
+      1.4344438525881742e-08
+    ],
+    "screening_score": 8.143748934315065e-06,
+    "threshold": 1e-06,
+    "selected": true
+  },
+  {
+    "operator_id": 86,
+    "type": "Double",
+    "excitation": "((6, 7), (8, 9))",
+    "optimal_theta": 0.0002914080894507284,
+    "optimal_cost": -13.639702472225514,
+    "state_energies": [
+      -7.862024323420937,
+      -7.732380572929709,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -4.6329384240095806e-07,
+      1.3026997613962976e-07,
+      0.0
+    ],
+    "screening_score": 6.907715494438065e-08,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 87,
+    "type": "Double",
+    "excitation": "((6, 7), (8, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 88,
+    "type": "Double",
+    "excitation": "((6, 7), (8, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 89,
+    "type": "Double",
+    "excitation": "((6, 7), (9, 10))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 90,
+    "type": "Double",
+    "excitation": "((6, 7), (9, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  },
+  {
+    "operator_id": 91,
+    "type": "Double",
+    "excitation": "((6, 7), (10, 11))",
+    "optimal_theta": 0.0,
+    "optimal_cost": -13.639702194705626,
+    "state_energies": [
+      -7.862023860127095,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 1e-06,
+    "selected": false
+  }
+]

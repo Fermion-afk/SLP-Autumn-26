@@ -1,0 +1,205 @@
+**************************************************************************
+ SS-COMPASS-VQE  |  Subspace-Search Commutativity-Screened VQE
+ Job ID: 11.12.2026.16.49.00  |  Started: 2026-12-11 16:49:00 IST  |  Workers: 12
+**************************************************************************
+--------------------------------------------------------------------------
+ # RHF/sto-3g  NFC=False  NIS=3  Thresh=(1.00e-06, 5.00e-07)
+   NOON_Cutoffs = (1.90, 0.10)
+   Weights      = [0.833333 0.833333 0.083333]
+   Scr_Weights  = [0.009901 0.49505  0.49505 ]
+--------------------------------------------------------------------------
+ Charge =  0   Multiplicity = 1 (2S = 0)
+ Checkpoint file: lih_eq_nano.chk.npz
+--------------------------------------------------------------------------
+
+==========================================================================
+ [Stage 1/9] Entering HF_SOLVER  (2026-12-11 16:49:00 IST)
+==========================================================================
+ SCF Done:  E(RHF) =    -7.862023860127 Ha  |  Active MOs = 6 (Core = 0)
+ Active Electrons: N_alpha = 2, N_beta = 2 (Total N = 4)
+ Nuclear Repulsion =   0.995317638094 Ha  |  Shift =   0.995317638094 Ha
+ HF_SOLVER completed in 1.86 s.
+
+==========================================================================
+ [Stage 2/9] Entering initialize_states  (2026-12-11 16:49:02 IST)
+==========================================================================
+ Spin sectors explored (N=4): [(1, 3), (2, 2), (3, 1)]
+ CSF-closed fixed-N CIS determinant space dimension: 33
+   Root           E_SCI (Ha)     Delta_E (Ha)      <S^2>   Mult
+   ----   ------------------   --------------   --------   ----
+      0      -7.862023860127       0.00000000     0.0000      1
+      1      -7.732380703200       0.12964316     2.0000      3
+      2      -7.732380703200       0.12964316     2.0000      3
+ initialize_states completed in 0.07 s.
+
+==========================================================================
+ [Stage 3/9] Entering compute_1rdm  (2026-12-11 16:49:02 IST)
+==========================================================================
+ 1-RDM state-averaged over degenerate root(s) [1, 2, 3] (g=3, E=-7.7323807032 Ha)
+    NO         NOON   Class              Spin-Orbitals (a, b)
+   ---   ----------   ----------------   --------------------
+     0     1.999992   O_I (Inact-Occ)    (0, 6)
+     1     1.000008   O_A (Act-Occ)      (1, 7)
+     2     0.999992   V_A (Act-Virt)     (2, 8)
+     3     0.000008   V_I (Inact-Virt)   (3, 9)
+     4     0.000000   V_I (Inact-Virt)   (4, 10)
+     5     0.000000   V_I (Inact-Virt)   (5, 11)
+ Unitary NO-basis invariance check: max |E_NO - E_SCI| = 3.73e-14 Ha
+ Compiled 3 sparse Givens circuits on 12 NO qubits.
+ compute_1rdm completed in 1.62 s.
+
+==========================================================================
+ [Stage 4/9] Entering compute_exact_spectrum  (2026-12-11 16:49:04 IST)
+==========================================================================
+ Fixed-N Hilbert space dimension (N=4, 2M=12): 495
+   Exact Root  0:    -7.882401932290 Ha  |  <S^2> =   0.0000  |  Mult = 1
+   Exact Root  1:    -7.766418475108 Ha  |  <S^2> =   2.0000  |  Mult = 3
+   Exact Root  2:    -7.766418475108 Ha  |  <S^2> =   2.0000  |  Mult = 3
+ compute_exact_spectrum completed in 1.29 s.
+
+==========================================================================
+ [Stage 5/9] Entering pool_creator  (2026-12-11 16:49:05 IST)
+==========================================================================
+ NO-Basis Operator Pools (OP + SS Scatterers, Active CSO = [1, 7, 2, 8]):
+   Clusters = 92 (Singles = 16, Doubles = 76)  |  Sh = 16 (OP = 16, SS = 0)  |  Sp = 24 (OP = 18, SS = 6)
+ pool_creator completed in 0.65 s.
+
+==========================================================================
+ [Stage 7/9] Entering screener  (2026-12-11 16:49:05 IST)
+==========================================================================
+ --- Submethod 5a: _screen_clusters (pool=92, threshold=1.00e-06, workers=12) ---
+   Cluster progress: 1/92 (1.1%)
+   Cluster progress: 9/92 (9.8%)
+   Cluster progress: 18/92 (19.6%)
+   Cluster progress: 27/92 (29.3%)
+   Cluster progress: 36/92 (39.1%)
+   Cluster progress: 45/92 (48.9%)
+   Cluster progress: 54/92 (58.7%)
+   Cluster progress: 63/92 (68.5%)
+   Cluster progress: 72/92 (78.3%)
+   Cluster progress: 81/92 (88.0%)
+   Cluster progress: 90/92 (97.8%)
+   Cluster progress: 92/92 (100.0%)
+ Saved Cluster screening data to lih_eq_nano_cluster_screening.json
+ _screen_clusters accepted 19/92 (Singles = 6, Doubles = 13) in 378.42 s.
+ --- Submethod 5b: _screen_s (candidates=176, cached=0, pending=176, threshold=5.00e-07, workers=12) ---
+   S progress: 1/176 (0.6%)
+   S progress: 17/176 (9.7%)
+   S progress: 34/176 (19.3%)
+   S progress: 51/176 (29.0%)
+   S progress: 68/176 (38.6%)
+   S progress: 85/176 (48.3%)
+   S progress: 102/176 (58.0%)
+   S progress: 119/176 (67.6%)
+   S progress: 136/176 (77.3%)
+   S progress: 153/176 (86.9%)
+   S progress: 170/176 (96.6%)
+   S progress: 176/176 (100.0%)
+ Saved S-scatterer screening data to lih_eq_nano_s_screening.json
+ _screen_s accepted 60/176 (OP-Sh=48, SS-Sh=0, OP-Sp=12, SS-Sp=0) in 2815.79 s.
+ screener completed in 3194.21 s.
+
+==========================================================================
+ [Stage 8/9] Entering ansatz_assembler  (2026-12-11 17:42:20 IST)
+==========================================================================
+ Assembled Ansatz: 79 operator(s), 79 parameter(s).
+      #   Type             Excitation                       Theta_Init
+   ----   --------------   ------------------------------   ----------
+      1   Single           ((7,), (9,))                      -0.095451
+      2   Single           ((1,), (3,))                      -0.085203
+      3   Single           ((0,), (3,))                       0.003696
+      4   Double           ((1, 7), (3, 9))                  -0.100231
+      5   OP-S-hole        ((7, 0), (9, 1))                  -0.003694
+      6   OP-S-hole        ((1, 6), (3, 7))                  -0.004027
+      7   OP-S-hole        ((1, 6), (2, 7))                  -0.003719
+      8   OP-S-hole        ((7, 0), (8, 1))                  -0.003719
+      9   OP-S-hole        ((6, 0), (9, 1))                   0.001235
+     10   OP-S-hole        ((0, 6), (3, 7))                   0.001233
+     11   Single           ((6,), (9,))                       0.003512
+     12   Double           ((1, 7), (3, 8))                   0.071298
+     13   OP-S-particle    ((0, 8), (5, 11))                 -0.005115
+     14   OP-S-particle    ((0, 8), (4, 10))                 -0.005115
+     15   OP-S-particle    ((0, 8), (3, 9))                  -0.002763
+     16   OP-S-hole        ((7, 0), (9, 1))                  -0.003694
+     17   OP-S-hole        ((1, 6), (3, 7))                  -0.004027
+     18   OP-S-hole        ((1, 6), (2, 7))                  -0.003724
+     19   OP-S-hole        ((7, 0), (8, 1))                  -0.003719
+     20   OP-S-hole        ((6, 0), (9, 1))                   0.001233
+     21   OP-S-hole        ((0, 6), (3, 7))                   0.001233
+     22   Double           ((1, 7), (2, 9))                   0.071297
+     23   OP-S-particle    ((6, 2), (10, 4))                 -0.005107
+     24   OP-S-particle    ((6, 2), (11, 5))                 -0.005107
+     25   OP-S-hole        ((7, 0), (9, 1))                  -0.003695
+     26   OP-S-hole        ((1, 6), (3, 7))                  -0.004027
+     27   OP-S-hole        ((7, 0), (8, 1))                  -0.003724
+     28   OP-S-hole        ((1, 6), (2, 7))                  -0.003719
+     29   OP-S-hole        ((6, 0), (9, 1))                   0.001235
+     30   OP-S-particle    ((6, 2), (9, 3))                  -0.002761
+     31   OP-S-hole        ((0, 6), (3, 7))                   0.001231
+     32   Double           ((0, 6), (5, 11))                 -0.001828
+     33   Double           ((0, 6), (4, 10))                 -0.001828
+     34   Double           ((0, 7), (4, 10))                 -0.003102
+     35   OP-S-hole        ((1, 6), (3, 7))                  -0.004026
+     36   OP-S-hole        ((1, 6), (2, 7))                  -0.003719
+     37   OP-S-hole        ((0, 6), (3, 7))                   0.001233
+     38   Double           ((0, 7), (5, 11))                 -0.003102
+     39   OP-S-hole        ((1, 6), (3, 7))                  -0.004026
+     40   OP-S-hole        ((1, 6), (2, 7))                  -0.003719
+     41   OP-S-hole        ((0, 6), (3, 7))                   0.001233
+     42   Double           ((1, 7), (2, 8))                  -0.050544
+     43   OP-S-particle    ((0, 8), (5, 11))                 -0.005123
+     44   OP-S-particle    ((0, 8), (4, 10))                 -0.005123
+     45   OP-S-particle    ((0, 8), (3, 9))                  -0.002761
+     46   OP-S-particle    ((6, 2), (10, 4))                 -0.005116
+     47   OP-S-particle    ((6, 2), (11, 5))                 -0.005116
+     48   OP-S-hole        ((7, 0), (9, 1))                  -0.003693
+     49   OP-S-hole        ((1, 6), (3, 7))                  -0.004024
+     50   OP-S-hole        ((1, 6), (2, 7))                  -0.003713
+     51   OP-S-hole        ((7, 0), (8, 1))                  -0.003713
+     52   OP-S-hole        ((6, 0), (9, 1))                   0.001234
+     53   OP-S-particle    ((6, 2), (9, 3))                  -0.002758
+     54   OP-S-hole        ((0, 6), (3, 7))                   0.001232
+     55   Single           ((0,), (2,))                       0.001426
+     56   Double           ((0, 6), (3, 9))                  -0.001307
+     57   Double           ((1, 7), (4, 10))                 -0.035114
+     58   OP-S-hole        ((7, 0), (9, 1))                  -0.003695
+     59   OP-S-hole        ((1, 6), (3, 7))                  -0.004027
+     60   OP-S-hole        ((1, 6), (2, 7))                  -0.003719
+     61   OP-S-hole        ((7, 0), (8, 1))                  -0.003719
+     62   OP-S-hole        ((6, 0), (9, 1))                   0.001235
+     63   OP-S-hole        ((0, 6), (3, 7))                   0.001232
+     64   Double           ((1, 7), (5, 11))                 -0.035114
+     65   OP-S-hole        ((7, 0), (9, 1))                  -0.003695
+     66   OP-S-hole        ((1, 6), (3, 7))                  -0.004027
+     67   OP-S-hole        ((1, 6), (2, 7))                  -0.003719
+     68   OP-S-hole        ((7, 0), (8, 1))                  -0.003719
+     69   OP-S-hole        ((6, 0), (9, 1))                   0.001235
+     70   OP-S-hole        ((0, 6), (3, 7))                   0.001232
+     71   Double           ((1, 6), (4, 10))                 -0.003114
+     72   OP-S-hole        ((7, 0), (9, 1))                  -0.003694
+     73   OP-S-hole        ((7, 0), (8, 1))                  -0.003719
+     74   OP-S-hole        ((6, 0), (9, 1))                   0.001235
+     75   Double           ((1, 6), (5, 11))                 -0.003114
+     76   OP-S-hole        ((7, 0), (9, 1))                  -0.003694
+     77   OP-S-hole        ((7, 0), (8, 1))                  -0.003719
+     78   OP-S-hole        ((6, 0), (9, 1))                   0.001235
+     79   Single           ((6,), (8,))                       0.001270
+ ansatz_assembler completed in 0.00 s.
+
+==========================================================================
+ [Stage 9/9] Entering final_vqe_runner  (2026-12-11 17:42:20 IST)
+==========================================================================
+ Starting Global SS-VQE: 79 parameters | 3 states | Resumed evals = 0
+   Eval     1 | Weighted E =   -13.6639516087 Ha | States = [-7.87234038, -7.74924166, -7.75159899] | Best =   -13.6639516087 Ha
+   Eval     2 | Weighted E =    -9.9677073395 Ha | States = [-7.67534355, -3.92691805, -3.58987204] | Best =   -13.6639516087 Ha
+   Eval     3 | Weighted E =   -13.6669036952 Ha | States = [-7.87251679, -7.75242629, -7.75341361] | Best =   -13.6669036952 Ha
+   Eval     4 | Weighted E =   -13.6675299199 Ha | States = [-7.87264901, -7.75300281, -7.75384082] | Best =   -13.6675299199 Ha
+   Eval     5 | Weighted E =   -13.6675786440 Ha | States = [-7.87272954, -7.75298321, -7.75381621] | Best =   -13.6675786440 Ha
+   Eval     6 | Weighted E =   -13.6676552287 Ha | States = [-7.87295047, -7.75286540, -7.75370407] | Best =   -13.6676552287 Ha
+   Eval     7 | Weighted E =   -13.6677511039 Ha | States = [-7.87337137, -7.75258399, -7.75345965] | Best =   -13.6677511039 Ha
+   Eval     8 | Weighted E =   -13.6677769073 Ha | States = [-7.87384484, -7.75218179, -7.75305658] | Best =   -13.6677769073 Ha
+   Eval     9 | Weighted E =   -13.6678204602 Ha | States = [-7.87383991, -7.75223158, -7.75313064] | Best =   -13.6678204602 Ha
+   Eval    10 | Weighted E =   -13.6678319339 Ha | States = [-7.87388030, -7.75220620, -7.75311828] | Best =   -13.6678319339 Ha
+   Eval    11 | Weighted E =   -13.6678396332 Ha | States = [-7.87394569, -7.75215439, -7.75307479] | Best =   -13.6678396332 Ha
+   Eval    12 | Weighted E =   -13.6678431141 Ha | States = [-7.87392829, -7.75217382, -7.75309632] | Best =   -13.6678431141 Ha
+

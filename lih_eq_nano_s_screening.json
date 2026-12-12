@@ -1,0 +1,4578 @@
+[
+  {
+    "candidate_id": 0,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023146162314085,
+    "optimal_theta_s_2p": -5.0177294260139446e-05,
+    "optimal_cost": -13.648574542042603,
+    "state_energies": [
+      -7.872670683505462,
+      -7.7323806966256905,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -1.3305562873711096e-08,
+      6.573994681957629e-09,
+      0.0
+    ],
+    "screening_score": 3.3861910591246788e-09,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 1,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023132744459434,
+    "optimal_theta_s_2p": 0.0012349882148662106,
+    "optimal_cost": -13.648578833837458,
+    "state_energies": [
+      -7.872670670199519,
+      -7.73238499257907,
+      -7.732389378263588
+    ],
+    "delta_energies": [
+      3.801403636316536e-13,
+      -4.289379385014058e-06,
+      -8.6750638779165e-06
+    ],
+    "screening_score": 6.4180412230363194e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 2,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133707516227,
+    "optimal_theta_s_2p": -6.5226952145530786e-12,
+    "optimal_cost": -13.648574536432962,
+    "state_energies": [
+      -7.872670670199899,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "screening_score": 0.0,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 3,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.100231337075161,
+    "optimal_theta_s_2p": -6.524848714772662e-12,
+    "optimal_cost": -13.648574536432962,
+    "state_energies": [
+      -7.872670670199898,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      1.7763568394002505e-15,
+      0.0,
+      0.0
+    ],
+    "screening_score": 1.75876914792104e-17,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 4,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133707181718,
+    "optimal_theta_s_2p": -0.003719072595013128,
+    "optimal_cost": -13.648586918105805,
+    "state_energies": [
+      -7.872670670199873,
+      -7.732395561207123,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      2.6645352591003757e-14,
+      -1.4858007437723586e-05,
+      0.0
+    ],
+    "screening_score": 7.35544922685965e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 5,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133546459453,
+    "optimal_theta_s_2p": -0.0036944920560270152,
+    "optimal_cost": -13.64859133910488,
+    "state_energies": [
+      -7.872670670199825,
+      -7.7324006009824044,
+      -7.732383357436285
+    ],
+    "delta_energies": [
+      7.460698725481052e-14,
+      -1.989778271926923e-05,
+      -2.654236574528568e-06
+    ],
+    "screening_score": 1.1164365987767296e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 6,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133645052562,
+    "optimal_theta_s_2p": -1.3534503561104215e-07,
+    "optimal_cost": -13.648574536432948,
+    "state_energies": [
+      -7.872670670199901,
+      -7.732380703199667,
+      -7.7323807031996745
+    ],
+    "delta_energies": [
+      -1.7763568394002505e-15,
+      1.7763568394002505e-14,
+      3.552713678800501e-14
+    ],
+    "screening_score": 2.639912491029481e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 7,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.1002313364505256,
+    "optimal_theta_s_2p": -1.353450356086569e-07,
+    "optimal_cost": -13.648574536432948,
+    "state_energies": [
+      -7.872670670199901,
+      -7.732380703199667,
+      -7.732380703199676
+    ],
+    "delta_energies": [
+      -1.7763568394002505e-15,
+      1.7763568394002505e-14,
+      3.375077994860476e-14
+    ],
+    "screening_score": 2.551974033633429e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 8,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023146162314135,
+    "optimal_theta_s_2p": -5.0177294261494096e-05,
+    "optimal_cost": -13.648574542042594,
+    "state_energies": [
+      -7.872670683505459,
+      -7.732380696625683,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -1.3305559320997418e-08,
+      6.5740017873849865e-09,
+      0.0
+    ],
+    "screening_score": 3.3861945414875915e-09,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 9,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023132911334837,
+    "optimal_theta_s_2p": 0.0012326857053273999,
+    "optimal_cost": -13.648578110926932,
+    "state_energies": [
+      -7.87267067019953,
+      -7.732384992592819,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.694822225952521e-13,
+      -4.289393134015995e-06,
+      0.0
+    ],
+    "screening_score": 2.123461951190911e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 10,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10022579746158129,
+    "optimal_theta_s_2p": -1.209630184386892e-08,
+    "optimal_cost": -13.648574536405775,
+    "state_energies": [
+      -7.872670670167275,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.2624569712425e-11,
+      0.0,
+      0.0
+    ],
+    "screening_score": 3.2301554170717824e-13,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 11,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10022579746158125,
+    "optimal_theta_s_2p": -1.2096302040976769e-08,
+    "optimal_cost": -13.648574536405775,
+    "state_energies": [
+      -7.872670670167275,
+      -7.732380703199685,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.2624569712425e-11,
+      0.0,
+      0.0
+    ],
+    "screening_score": 3.2301554170717824e-13,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 12,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133707181733,
+    "optimal_theta_s_2p": -0.003719072595011927,
+    "optimal_cost": -13.648586918105812,
+    "state_energies": [
+      -7.872670670199873,
+      -7.732395561207132,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      2.6645352591003757e-14,
+      -1.485800744660537e-05,
+      0.0
+    ],
+    "screening_score": 7.3554492312565725e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 13,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133667506388,
+    "optimal_theta_s_2p": -0.004026727159178577,
+    "optimal_cost": -13.648591231402422,
+    "state_energies": [
+      -7.872670670199812,
+      -7.732400737163123,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      8.704148513061227e-14,
+      -2.0033963437526836e-05,
+      0.0
+    ],
+    "screening_score": 9.917803682805775e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 14,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133707130416,
+    "optimal_theta_s_2p": -1.3490163860963543e-07,
+    "optimal_cost": -13.648574536432958,
+    "state_energies": [
+      -7.8726706701999065,
+      -7.732380703199673,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -7.105427357601002e-15,
+      1.2434497875801753e-14,
+      0.0
+    ],
+    "screening_score": 6.226042783640482e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 15,
+    "parent_cluster_id": 75,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.1002313165769344,
+    "optimal_theta_cluster_2p": -0.10023133707130441,
+    "optimal_theta_s_2p": -1.3490163907996233e-07,
+    "optimal_cost": -13.648574536432955,
+    "state_energies": [
+      -7.872670670199903,
+      -7.732380703199673,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -3.552713678800501e-15,
+      1.2434497875801753e-14,
+      0.0
+    ],
+    "screening_score": 6.190867400682061e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 16,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 0,
+    "excitation": "((0, 8), (3, 9))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129763870115495,
+    "optimal_theta_s_2p": -0.0027633594641873456,
+    "optimal_cost": -13.642899035310357,
+    "state_energies": [
+      -7.86584672991962,
+      -7.7323918103413805,
+      -7.732403021114272
+    ],
+    "delta_energies": [
+      6.750155989720952e-13,
+      -1.092902146559993e-05,
+      -2.1960766254380815e-05
+    ],
+    "screening_score": 1.6282073135386664e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 17,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 2,
+    "excitation": "((0, 8), (3, 10))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759642769082,
+    "optimal_theta_s_2p": -1.3559870539457154e-07,
+    "optimal_cost": -13.642888097729154,
+    "state_energies": [
+      -7.86584672992029,
+      -7.732380881319897,
+      -7.732381060347978
+    ],
+    "delta_energies": [
+      5.329070518200751e-15,
+      1.7763568394002505e-14,
+      3.907985046680551e-14
+    ],
+    "screening_score": 2.819306944117427e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 18,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 4,
+    "excitation": "((0, 8), (3, 11))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759642769082,
+    "optimal_theta_s_2p": -1.3559870539522206e-07,
+    "optimal_cost": -13.642888097729156,
+    "state_energies": [
+      -7.86584672992029,
+      -7.732380881319899,
+      -7.73238106034798
+    ],
+    "delta_energies": [
+      5.329070518200751e-15,
+      1.5987211554602254e-14,
+      3.730349362740526e-14
+    ],
+    "screening_score": 2.6434300293253232e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 19,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 6,
+    "excitation": "((0, 8), (4, 9))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129331588459104,
+    "optimal_theta_s_2p": -1.369980859838426e-07,
+    "optimal_cost": -13.642888097717647,
+    "state_energies": [
+      -7.865846729914831,
+      -7.732380881312946,
+      -7.73238106033397
+    ],
+    "delta_energies": [
+      5.4640736379951704e-12,
+      6.9686478809671826e-12,
+      1.404742988597718e-11
+    ],
+    "screening_score": 1.0458098633516964e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 20,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 8,
+    "excitation": "((0, 8), (4, 10))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129440659418133,
+    "optimal_theta_s_2p": -0.005114714391842518,
+    "optimal_cost": -13.642917339790932,
+    "state_energies": [
+      -7.86584693502263,
+      -7.73240992059132,
+      -7.73243952135167
+    ],
+    "delta_energies": [
+      -2.051023351157255e-07,
+      -2.9039271405295608e-05,
+      -5.846100365225482e-05
+    ],
+    "screening_score": 4.331899856646175e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 21,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 10,
+    "excitation": "((0, 8), (4, 11))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129416552613715,
+    "optimal_theta_s_2p": -1.3847902474955869e-07,
+    "optimal_cost": -13.642888097721764,
+    "state_energies": [
+      -7.865846729918114,
+      -7.73238088131433,
+      -7.732381060336752
+    ],
+    "delta_energies": [
+      2.1813661987835076e-12,
+      5.5848659030743875e-12,
+      1.1265655075476388e-11
+    ],
+    "screening_score": 8.363439753725963e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 22,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 12,
+    "excitation": "((0, 8), (5, 9))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129331588459101,
+    "optimal_theta_s_2p": -1.3699808593700506e-07,
+    "optimal_cost": -13.642888097717647,
+    "state_energies": [
+      -7.865846729914831,
+      -7.732380881312946,
+      -7.732381060333972
+    ],
+    "delta_energies": [
+      5.4640736379951704e-12,
+      6.9686478809671826e-12,
+      1.404565352913778e-11
+    ],
+    "screening_score": 1.0457219248943003e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 23,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 14,
+    "excitation": "((0, 8), (5, 10))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.0712941655261369,
+    "optimal_theta_s_2p": -1.38479025843085e-07,
+    "optimal_cost": -13.642888097721766,
+    "state_energies": [
+      -7.865846729918112,
+      -7.73238088131433,
+      -7.7323810603367535
+    ],
+    "delta_energies": [
+      2.183142555622908e-12,
+      5.5848659030743875e-12,
+      1.1263878718636988e-11
+    ],
+    "screening_score": 8.362577956843483e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 24,
+    "parent_cluster_id": 74,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 16,
+    "excitation": "((0, 8), (5, 11))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129440659418189,
+    "optimal_theta_s_2p": -0.005114714391842173,
+    "optimal_cost": -13.642917339790934,
+    "state_energies": [
+      -7.865846935022632,
+      -7.73240992059132,
+      -7.7324395213516715
+    ],
+    "delta_energies": [
+      -2.0510233689208235e-07,
+      -2.9039271405295608e-05,
+      -5.8461003654031174e-05
+    ],
+    "screening_score": 4.331899856735872e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 25,
+    "parent_cluster_id": 74,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 19,
+    "excitation": "((6, 8), (9, 10))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129331700897666,
+    "optimal_theta_s_2p": -1.3700437867416974e-07,
+    "optimal_cost": -13.642888097717648,
+    "state_energies": [
+      -7.865846729914831,
+      -7.73238088131295,
+      -7.732381060333972
+    ],
+    "delta_energies": [
+      5.4640736379951704e-12,
+      6.965095167288382e-12,
+      1.404565352913778e-11
+    ],
+    "screening_score": 1.0455460479795083e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 26,
+    "parent_cluster_id": 74,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 21,
+    "excitation": "((6, 8), (9, 11))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129331700897633,
+    "optimal_theta_s_2p": -1.3700437868371072e-07,
+    "optimal_cost": -13.642888097717654,
+    "state_energies": [
+      -7.865846729914835,
+      -7.7323808813129515,
+      -7.7323810603339735
+    ],
+    "delta_energies": [
+      5.46052092431637e-12,
+      6.963318810448982e-12,
+      1.404387717229838e-11
+    ],
+    "screening_score": 1.0453666535264203e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 27,
+    "parent_cluster_id": 74,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 23,
+    "excitation": "((6, 8), (10, 11))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129416752964085,
+    "optimal_theta_s_2p": -1.3848927108740805e-07,
+    "optimal_cost": -13.64288809772177,
+    "state_energies": [
+      -7.865846729918117,
+      -7.732380881314328,
+      -7.732381060336764
+    ],
+    "delta_energies": [
+      2.177813485104707e-12,
+      5.586642259913788e-12,
+      1.1253220577600587e-11
+    ],
+    "screening_score": 8.358128270899243e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 28,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.071297593791714,
+    "optimal_theta_s_2p": -2.1273455541115718e-07,
+    "optimal_cost": -13.642888097729088,
+    "state_energies": [
+      -7.8658467299203005,
+      -7.732380881319803,
+      -7.732381060348019
+    ],
+    "delta_energies": [
+      -5.329070518200751e-15,
+      1.1191048088221578e-13,
+      -1.7763568394002505e-15
+    ],
+    "screening_score": 5.6333375807910914e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 29,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.0712919635578551,
+    "optimal_theta_s_2p": 0.0012331219730739786,
+    "optimal_cost": -13.642892422271283,
+    "state_energies": [
+      -7.865846764200067,
+      -7.732385169480987,
+      -7.732389730444859
+    ],
+    "delta_energies": [
+      -3.4279771909950796e-08,
+      -4.288161072452112e-06,
+      -8.670096841356667e-06
+    ],
+    "screening_score": 6.415318568934147e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 30,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129047294295848,
+    "optimal_theta_s_2p": -1.3373972111165554e-07,
+    "optimal_cost": -13.642888097697274,
+    "state_energies": [
+      -7.865846729895959,
+      -7.732380881308306,
+      -7.732381060324621
+    ],
+    "delta_energies": [
+      2.433608869978343e-11,
+      1.1608491945480637e-11,
+      2.33963959317407e-11
+    ],
+    "screening_score": 1.757010378773119e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 31,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129047294295844,
+    "optimal_theta_s_2p": -1.3373972124522925e-07,
+    "optimal_cost": -13.64288809769727,
+    "state_energies": [
+      -7.865846729895957,
+      -7.732380881308306,
+      -7.732381060324623
+    ],
+    "delta_energies": [
+      2.4337865056622832e-11,
+      1.1608491945480637e-11,
+      2.33946195749013e-11
+    ],
+    "screening_score": 1.756924199084871e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 32,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759703989681,
+    "optimal_theta_s_2p": -0.0037190726307797617,
+    "optimal_cost": -13.642900479402316,
+    "state_energies": [
+      -7.865846729920674,
+      -7.732395739327303,
+      -7.732381060348032
+    ],
+    "delta_energies": [
+      -3.7836400679225335e-13,
+      -1.4858007387985595e-05,
+      -1.4210854715202004e-14
+    ],
+    "screening_score": 7.355449212754321e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 33,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129760463593389,
+    "optimal_theta_s_2p": -0.0036940511721758975,
+    "optimal_cost": -13.642904896391023,
+    "state_energies": [
+      -7.865846729920553,
+      -7.7324007783824085,
+      -7.732383673662658
+    ],
+    "delta_energies": [
+      -2.575717417130363e-13,
+      -1.989706249361234e-05,
+      -2.6133146402429475e-06
+    ],
+    "screening_score": 1.1143751058914217e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 34,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759668369788,
+    "optimal_theta_s_2p": -1.3534503143231014e-07,
+    "optimal_cost": -13.64288809772917,
+    "state_energies": [
+      -7.865846729920297,
+      -7.732380881319906,
+      -7.732381060347991
+    ],
+    "delta_energies": [
+      -1.7763568394002505e-15,
+      8.881784197001252e-15,
+      2.6645352591003757e-14
+    ],
+    "screening_score": 1.760527917068961e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 35,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.0712975966836979,
+    "optimal_theta_s_2p": -1.3534503168991657e-07,
+    "optimal_cost": -13.64288809772917,
+    "state_energies": [
+      -7.865846729920297,
+      -7.732380881319906,
+      -7.7323810603479926
+    ],
+    "delta_energies": [
+      -1.7763568394002505e-15,
+      8.881784197001252e-15,
+      2.4868995751603507e-14
+    ],
+    "screening_score": 1.6725894596729092e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 36,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129766211076091,
+    "optimal_theta_s_2p": -2.5740524637979386e-05,
+    "optimal_cost": -13.642888099187285,
+    "state_energies": [
+      -7.865846733400894,
+      -7.732380879589022,
+      -7.732381060348243
+    ],
+    "delta_energies": [
+      -3.480598920191369e-09,
+      1.7308927624526405e-09,
+      -2.255973186038318e-13
+    ],
+    "screening_score": 8.914506624629067e-10,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 37,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129757699467633,
+    "optimal_theta_s_2p": 0.0012325247787573978,
+    "optimal_cost": -13.642891671290078,
+    "state_energies": [
+      -7.865846729919704,
+      -7.732385169593592,
+      -7.732381060347968
+    ],
+    "delta_energies": [
+      5.915268275202834e-13,
+      -4.288273677488519e-06,
+      4.973799150320701e-14
+    ],
+    "screening_score": 2.1229077916123993e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 38,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129187766811455,
+    "optimal_theta_s_2p": -4.517948555180424e-09,
+    "optimal_cost": -13.642888097708648,
+    "state_energies": [
+      -7.865846729906809,
+      -7.732380881310637,
+      -7.732381060329305
+    ],
+    "delta_energies": [
+      1.3486101124726702e-11,
+      9.277911772187508e-12,
+      1.871214294624224e-11
+    ],
+    "screening_score": 1.398998848560608e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 39,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129187766811462,
+    "optimal_theta_s_2p": -4.517948262309227e-09,
+    "optimal_cost": -13.642888097708648,
+    "state_energies": [
+      -7.865846729906809,
+      -7.732380881310637,
+      -7.732381060329305
+    ],
+    "delta_energies": [
+      1.3486101124726702e-11,
+      9.277911772187508e-12,
+      1.871214294624224e-11
+    ],
+    "screening_score": 1.398998848560608e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 40,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129764687415131,
+    "optimal_theta_s_2p": -0.003724001944040369,
+    "optimal_cost": -13.64290051224722,
+    "state_energies": [
+      -7.865846729920528,
+      -7.732395778741316,
+      -7.73238106034819
+    ],
+    "delta_energies": [
+      -2.327027459614328e-13,
+      -1.4897421401371957e-05,
+      -1.723066134218243e-13
+    ],
+    "screening_score": 7.374961177392389e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 41,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759746748766,
+    "optimal_theta_s_2p": -0.004026973996988153,
+    "optimal_cost": -13.642904794746606,
+    "state_energies": [
+      -7.86584672992081,
+      -7.732400917740315,
+      -7.73238106034803
+    ],
+    "delta_energies": [
+      -5.151434834260726e-13,
+      -2.0036420400160182e-05,
+      -1.2434497875801753e-14
+    ],
+    "screening_score": 9.919020011335421e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 42,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759703285919,
+    "optimal_theta_s_2p": -1.3490162542335177e-07,
+    "optimal_cost": -13.64288809772917,
+    "state_energies": [
+      -7.865846729920292,
+      -7.732380881319908,
+      -7.732381060348032
+    ],
+    "delta_energies": [
+      3.552713678800501e-15,
+      7.105427357601002e-15,
+      -1.4210854715202004e-14
+    ],
+    "screening_score": 1.0587790270484661e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 43,
+    "parent_cluster_id": 74,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": 0.07129759316249372,
+    "optimal_theta_cluster_2p": 0.07129759703285919,
+    "optimal_theta_s_2p": -1.3490162542335177e-07,
+    "optimal_cost": -13.642888097729168,
+    "state_energies": [
+      -7.865846729920292,
+      -7.732380881319904,
+      -7.732381060348032
+    ],
+    "delta_energies": [
+      3.552713678800501e-15,
+      1.0658141036401503e-14,
+      -1.4210854715202004e-14
+    ],
+    "screening_score": 1.2346559418405701e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 44,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129744487643831,
+    "optimal_theta_s_2p": -2.5740369700185634e-05,
+    "optimal_cost": -13.642888069424938,
+    "state_energies": [
+      -7.865846733401265,
+      -7.73238087958869,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -3.4805829329798144e-09,
+      1.7308767752410859e-09,
+      0.0
+    ],
+    "screening_score": 8.913309078716249e-10,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 45,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129736168828772,
+    "optimal_theta_s_2p": 0.001234853859238499,
+    "optimal_cost": -13.642892364436538,
+    "state_energies": [
+      -7.865846729920084,
+      -7.73238516957917,
+      -7.732389378245888
+    ],
+    "delta_energies": [
+      5.986322548778844e-13,
+      -4.28825960341328e-06,
+      -8.675046178296952e-06
+    ],
+    "screening_score": 6.417478115684593e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 46,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129011734813193,
+    "optimal_theta_s_2p": -1.3363303426566601e-07,
+    "optimal_cost": -13.642888067933699,
+    "state_energies": [
+      -7.865846729892744,
+      -7.732380881307733,
+      -7.732380703199621
+    ],
+    "delta_energies": [
+      2.793854037008714e-11,
+      1.1834089264084469e-11,
+      8.881784197001252e-14
+    ],
+    "screening_score": 6.179048472008031e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 47,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129011734813184,
+    "optimal_theta_s_2p": -1.3363303411669664e-07,
+    "optimal_cost": -13.6428880679337,
+    "state_energies": [
+      -7.865846729892744,
+      -7.732380881307734,
+      -7.732380703199623
+    ],
+    "delta_energies": [
+      2.793854037008714e-11,
+      1.1832312907245068e-11,
+      8.704148513061227e-14
+    ],
+    "screening_score": 6.177289702860111e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 48,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129742963865165,
+    "optimal_theta_s_2p": -0.0037240019293527426,
+    "optimal_cost": -13.64290048248479,
+    "state_energies": [
+      -7.865846729920933,
+      -7.7323957787408455,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -2.504663143554353e-13,
+      -1.4897421278803336e-05,
+      0.0
+    ],
+    "screening_score": 7.374961031590426e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 49,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737346085595,
+    "optimal_theta_s_2p": -0.0036946985243113766,
+    "optimal_cost": -13.64290487251782,
+    "state_energies": [
+      -7.865846729921171,
+      -7.73240078152615,
+      -7.732383355740633
+    ],
+    "delta_energies": [
+      -4.884981308350689e-13,
+      -1.9900206583045588e-05,
+      -2.652540922909452e-06
+    ],
+    "screening_score": 1.1164726492933171e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 50,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737944653697,
+    "optimal_theta_s_2p": -1.3534502328301293e-07,
+    "optimal_cost": -13.64288806796684,
+    "state_energies": [
+      -7.865846729920686,
+      -7.7323808813195525,
+      -7.7323807031996745
+    ],
+    "delta_energies": [
+      -3.552713678800501e-15,
+      1.4210854715202004e-14,
+      3.552713678800501e-14
+    ],
+    "screening_score": 2.465794345385298e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 51,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737944653733,
+    "optimal_theta_s_2p": -1.3534502321188926e-07,
+    "optimal_cost": -13.64288806796684,
+    "state_energies": [
+      -7.865846729920686,
+      -7.732380881319554,
+      -7.732380703199676
+    ],
+    "delta_energies": [
+      -3.552713678800501e-15,
+      1.2434497875801753e-14,
+      3.375077994860476e-14
+    ],
+    "screening_score": 2.289917430593194e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 52,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 1,
+    "excitation": "((6, 2), (9, 3))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129740464224812,
+    "optimal_theta_s_2p": -0.0027611082877974725,
+    "optimal_cost": -13.642897175491749,
+    "state_energies": [
+      -7.865846729920045,
+      -7.732391810350083,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      6.377121053446899e-13,
+      -1.0929030516138027e-05,
+      0.0
+    ],
+    "screening_score": 5.4104111529169645e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 53,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 3,
+    "excitation": "((6, 2), (9, 4))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737958535859,
+    "optimal_theta_s_2p": -1.3518653676548344e-07,
+    "optimal_cost": -13.642888067966831,
+    "state_energies": [
+      -7.865846729920679,
+      -7.732380881319549,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.552713678800501e-15,
+      1.7763568394002505e-14,
+      0.0
+    ],
+    "screening_score": 8.829021122563621e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 54,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 5,
+    "excitation": "((6, 2), (9, 5))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.0712973795853575,
+    "optimal_theta_s_2p": -1.3518653712261963e-07,
+    "optimal_cost": -13.642888067966831,
+    "state_energies": [
+      -7.865846729920681,
+      -7.732380881319547,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      1.7763568394002505e-15,
+      1.9539925233402755e-14,
+      0.0
+    ],
+    "screening_score": 9.69081800504493e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 55,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 7,
+    "excitation": "((6, 2), (10, 3))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.0712937800698972,
+    "optimal_theta_s_2p": -1.4070457816516176e-07,
+    "optimal_cost": -13.642888067958689,
+    "state_energies": [
+      -7.865846729916757,
+      -7.732380881313699,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.9257486150745535e-12,
+      5.867306640539027e-12,
+      0.0
+    ],
+    "screening_score": 2.9434760459606525e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 56,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 9,
+    "excitation": "((6, 2), (10, 4))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129689923371105,
+    "optimal_theta_s_2p": -0.005106563754860027,
+    "optimal_cost": -13.64291243836834,
+    "state_energies": [
+      -7.86584693532978,
+      -7.732409920392258,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -2.0540909773103522e-07,
+      -2.903907269136141e-05,
+      0.0
+    ],
+    "screening_score": 1.4377812313522789e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 57,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 11,
+    "excitation": "((6, 2), (10, 5))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129506548068464,
+    "optimal_theta_s_2p": -1.4411349500927963e-07,
+    "optimal_cost": -13.64288806796347,
+    "state_energies": [
+      -7.865846729920402,
+      -7.732380881315792,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      2.8066438062523957e-13,
+      3.774758283725532e-12,
+      0.0
+    ],
+    "screening_score": 1.87147107491982e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 58,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 13,
+    "excitation": "((6, 2), (11, 3))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129378006989746,
+    "optimal_theta_s_2p": -1.4070457804026167e-07,
+    "optimal_cost": -13.642888067958689,
+    "state_energies": [
+      -7.865846729916757,
+      -7.732380881313699,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.9257486150745535e-12,
+      5.867306640539027e-12,
+      0.0
+    ],
+    "screening_score": 2.9434760459606525e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 59,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 15,
+    "excitation": "((6, 2), (11, 4))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129506548068475,
+    "optimal_theta_s_2p": -1.4411349445633652e-07,
+    "optimal_cost": -13.642888067963472,
+    "state_energies": [
+      -7.865846729920404,
+      -7.732380881315792,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      2.788880237858393e-13,
+      3.774758283725532e-12,
+      0.0
+    ],
+    "screening_score": 1.871453487228341e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 60,
+    "parent_cluster_id": 71,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 17,
+    "excitation": "((6, 2), (11, 5))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129689923371023,
+    "optimal_theta_s_2p": -0.005106563754860065,
+    "optimal_cost": -13.64291243836834,
+    "state_energies": [
+      -7.865846935329782,
+      -7.732409920392256,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -2.0540909950739206e-07,
+      -2.9039072689585055e-05,
+      0.0
+    ],
+    "screening_score": 1.4377812312660992e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 61,
+    "parent_cluster_id": 71,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 18,
+    "excitation": "((0, 2), (3, 4))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129377612105565,
+    "optimal_theta_s_2p": -1.4068275025133636e-07,
+    "optimal_cost": -13.642888067958678,
+    "state_energies": [
+      -7.865846729916748,
+      -7.732380881313694,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.934630399271555e-12,
+      5.872635711057228e-12,
+      0.0
+    ],
+    "screening_score": 2.94620213813993e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 62,
+    "parent_cluster_id": 71,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 20,
+    "excitation": "((0, 2), (3, 5))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129377612105572,
+    "optimal_theta_s_2p": -1.4068275048790928e-07,
+    "optimal_cost": -13.642888067958678,
+    "state_energies": [
+      -7.865846729916748,
+      -7.732380881313696,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.934630399271555e-12,
+      5.870859354217828e-12,
+      0.0
+    ],
+    "screening_score": 2.9453227535659698e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 63,
+    "parent_cluster_id": 71,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 22,
+    "excitation": "((0, 2), (4, 5))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129505831338032,
+    "optimal_theta_s_2p": -1.440759436058866e-07,
+    "optimal_cost": -13.642888067963442,
+    "state_energies": [
+      -7.865846729920384,
+      -7.732380881315776,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      2.984279490192421e-13,
+      3.7907454952801345e-12,
+      0.0
+    ],
+    "screening_score": 1.8795614130002574e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 64,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.0712973765576749,
+    "optimal_theta_s_2p": -2.127345110601326e-07,
+    "optimal_cost": -13.64288806796676,
+    "state_energies": [
+      -7.865846729920679,
+      -7.732380881319462,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.552713678800501e-15,
+      1.0480505352461478e-13,
+      0.0
+    ],
+    "screening_score": 5.19188652466291e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 65,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129114865854082,
+    "optimal_theta_s_2p": 0.001230546555763004,
+    "optimal_cost": -13.642891670008886,
+    "state_energies": [
+      -7.865846764222167,
+      -7.732385169468526,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -3.4301484319598785e-08,
+      -4.2881489594748246e-06,
+      0.0
+    ],
+    "screening_score": 2.123185638198622e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 66,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07128953532091588,
+    "optimal_theta_s_2p": -1.3320558146876632e-07,
+    "optimal_cost": -13.642888067928173,
+    "state_energies": [
+      -7.865846729887051,
+      -7.732380881306786,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.363176404036494e-11,
+      1.2780887459484802e-11,
+      0.0
+    ],
+    "screening_score": 6.660159772421832e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 67,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07128953532091586,
+    "optimal_theta_s_2p": -1.3320558138419855e-07,
+    "optimal_cost": -13.642888067928174,
+    "state_energies": [
+      -7.865846729887051,
+      -7.732380881306788,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      3.363176404036494e-11,
+      1.2779111102645402e-11,
+      0.0
+    ],
+    "screening_score": 6.659280387847872e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 68,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.0712973798059282,
+    "optimal_theta_s_2p": -0.0037190726307796108,
+    "optimal_cost": -13.642900449639978,
+    "state_energies": [
+      -7.865846729921057,
+      -7.732395739326946,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -3.7481129311345285e-13,
+      -1.485800737910381e-05,
+      0.0
+    ],
+    "screening_score": 7.355449201287147e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 69,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737940011856,
+    "optimal_theta_s_2p": -0.004026687945607973,
+    "optimal_cost": -13.642904762611176,
+    "state_energies": [
+      -7.865846729920981,
+      -7.73240091489246,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      -2.984279490192421e-13,
+      -2.0033572893041196e-05,
+      0.0
+    ],
+    "screening_score": 9.917610346044433e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 70,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737980178548,
+    "optimal_theta_s_2p": -1.349016387328008e-07,
+    "optimal_cost": -13.642888067966835,
+    "state_energies": [
+      -7.8658467299206825,
+      -7.732380881319549,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      1.7763568394002505e-14,
+      0.0
+    ],
+    "screening_score": 8.7938457396052e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 71,
+    "parent_cluster_id": 71,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": 0.07129737592837254,
+    "optimal_theta_cluster_2p": 0.07129737980178548,
+    "optimal_theta_s_2p": -1.3490163873301764e-07,
+    "optimal_cost": -13.642888067966835,
+    "state_energies": [
+      -7.8658467299206825,
+      -7.732380881319549,
+      -7.73238070319971
+    ],
+    "delta_energies": [
+      0.0,
+      1.7763568394002505e-14,
+      0.0
+    ],
+    "screening_score": 8.7938457396052e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 72,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.0031021169665817307,
+    "optimal_theta_s_2p": -2.1768411877123688e-07,
+    "optimal_cost": -13.639733456998998,
+    "state_energies": [
+      -7.862048202493065,
+      -7.73239166250849,
+      -7.732402833972432
+    ],
+    "delta_energies": [
+      -2.0481394358284888e-11,
+      1.758060363954428e-11,
+      3.009326121627964e-11
+    ],
+    "screening_score": 2.380370927870773e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 73,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.003102077499971654,
+    "optimal_theta_s_2p": 0.0012326857467339183,
+    "optimal_cost": -13.639737031493201,
+    "state_energies": [
+      -7.862048202469835,
+      -7.732395951921414,
+      -7.732402834005918
+    ],
+    "delta_energies": [
+      2.7480240305521875e-12,
+      -4.289395343803903e-06,
+      -3.3928415632544784e-12
+    ],
+    "screening_score": 2.123464748319776e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 74,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.003102077740221274,
+    "optimal_theta_s_2p": -1.3649375401594485e-07,
+    "optimal_cost": -13.639733456999046,
+    "state_energies": [
+      -7.862048202470414,
+      -7.73239166252787,
+      -7.73240283400571
+    ],
+    "delta_energies": [
+      2.168931700907706e-12,
+      -1.7994494783124537e-12,
+      -3.185007813044649e-12
+    ],
+    "screening_score": 2.489027685829335e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 75,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.0031020777402211283,
+    "optimal_theta_s_2p": -1.3649375340011802e-07,
+    "optimal_cost": -13.639733456999046,
+    "state_energies": [
+      -7.862048202470414,
+      -7.7323916625278715,
+      -7.73240283400571
+    ],
+    "delta_energies": [
+      2.168931700907706e-12,
+      -1.801225835151854e-12,
+      -3.185007813044649e-12
+    ],
+    "screening_score": 2.4899070704032957e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 76,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.0031019817144338586,
+    "optimal_theta_s_2p": -0.003718805857854101,
+    "optimal_cost": -13.639745837571684,
+    "state_energies": [
+      -7.862048201321916,
+      -7.732406520355391,
+      -7.732402834087144
+    ],
+    "delta_energies": [
+      1.1506671171446214e-09,
+      -1.4857829320646943e-05,
+      -8.461853440167033e-11
+    ],
+    "screening_score": 7.355414332932518e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 77,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.003102036358890084,
+    "optimal_theta_s_2p": -0.0040264956256561716,
+    "optimal_cost": -13.639750151410533,
+    "state_energies": [
+      -7.862048201875692,
+      -7.732411696412865,
+      -7.732402834040811
+    ],
+    "delta_energies": [
+      5.968914251752722e-10,
+      -2.0033886794834643e-05,
+      -3.82858189595936e-11
+    ],
+    "screening_score": 9.917790603208963e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 78,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.003102099570472381,
+    "optimal_theta_s_2p": -1.349017482242098e-07,
+    "optimal_cost": -13.639733456999073,
+    "state_energies": [
+      -7.862048202483023,
+      -7.732391662517146,
+      -7.732402833987186
+    ],
+    "delta_energies": [
+      -1.0439649145155272e-11,
+      8.924416761146858e-12,
+      1.5338841308221163e-11
+    ],
+    "screening_score": 1.2114876758550062e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 79,
+    "parent_cluster_id": 48,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968869353,
+    "optimal_theta_cluster_2p": -0.003102077161261475,
+    "optimal_theta_s_2p": -1.248551990512841e-07,
+    "optimal_cost": -13.63973345699908,
+    "state_energies": [
+      -7.862048202470084,
+      -7.732391662528193,
+      -7.732402834006206
+    ],
+    "delta_energies": [
+      2.4993340730361524e-12,
+      -2.1227464230832993e-12,
+      -3.680611371237319e-12
+    ],
+    "screening_score": 2.897695285040268e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 80,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.0031021169665821175,
+    "optimal_theta_s_2p": -2.176841191832337e-07,
+    "optimal_cost": -13.639733456998998,
+    "state_energies": [
+      -7.862048202493065,
+      -7.73239166250849,
+      -7.73240283397243
+    ],
+    "delta_energies": [
+      -2.0481394358284888e-11,
+      1.757882728270488e-11,
+      3.009326121627964e-11
+    ],
+    "screening_score": 2.380282989413377e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 81,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.003102077499971677,
+    "optimal_theta_s_2p": 0.0012326857467336461,
+    "optimal_cost": -13.639737031493198,
+    "state_energies": [
+      -7.8620482024698335,
+      -7.732395951921412,
+      -7.732402834005918
+    ],
+    "delta_energies": [
+      2.7498003873915877e-12,
+      -4.289395343803903e-06,
+      -3.3946179200938786e-12
+    ],
+    "screening_score": 2.123464749216748e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 82,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.0031020777402206564,
+    "optimal_theta_s_2p": -1.364937539888398e-07,
+    "optimal_cost": -13.639733456999048,
+    "state_energies": [
+      -7.862048202470416,
+      -7.73239166252787,
+      -7.7324028340057085
+    ],
+    "delta_energies": [
+      2.1671553440683056e-12,
+      -1.801225835151854e-12,
+      -3.185007813044649e-12
+    ],
+    "screening_score": 2.4898894827118163e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 83,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.0031020777402209695,
+    "optimal_theta_s_2p": -1.364937539593495e-07,
+    "optimal_cost": -13.63973345699905,
+    "state_energies": [
+      -7.862048202470416,
+      -7.7323916625278715,
+      -7.7324028340057085
+    ],
+    "delta_energies": [
+      2.1671553440683056e-12,
+      -1.8030021919912542e-12,
+      -3.185007813044649e-12
+    ],
+    "screening_score": 2.490768867285777e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 84,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.0031019816373618362,
+    "optimal_theta_s_2p": -0.0037188058575822677,
+    "optimal_cost": -13.639745837571683,
+    "state_energies": [
+      -7.86204820132187,
+      -7.732406520355428,
+      -7.732402834087204
+    ],
+    "delta_energies": [
+      1.1507133024224458e-09,
+      -1.4857829359726793e-05,
+      -8.468070689104934e-11
+    ],
+    "screening_score": 7.355414383514718e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 85,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.003102036358891551,
+    "optimal_theta_s_2p": -0.004026495625655291,
+    "optimal_cost": -13.639750151410531,
+    "state_energies": [
+      -7.862048201875692,
+      -7.732411696412863,
+      -7.732402834040809
+    ],
+    "delta_energies": [
+      5.968914251752722e-10,
+      -2.0033886794834643e-05,
+      -3.82858189595936e-11
+    ],
+    "screening_score": 9.917790603208963e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 86,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.003102077143011526,
+    "optimal_theta_s_2p": -1.2485513608974534e-07,
+    "optimal_cost": -13.639733456999078,
+    "state_energies": [
+      -7.86204820247007,
+      -7.7323916625282,
+      -7.73240283400622
+    ],
+    "delta_energies": [
+      2.5135449277513544e-12,
+      -2.1316282072803006e-12,
+      -3.696598582791921e-12
+    ],
+    "screening_score": 2.9101473706075487e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 87,
+    "parent_cluster_id": 53,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.0031020814968866304,
+    "optimal_theta_cluster_2p": -0.0031020995704705233,
+    "optimal_theta_s_2p": -1.3490174855098833e-07,
+    "optimal_cost": -13.639733456999076,
+    "state_energies": [
+      -7.862048202483025,
+      -7.732391662517148,
+      -7.732402833987188
+    ],
+    "delta_energies": [
+      -1.0441425501994672e-11,
+      8.920864047468058e-12,
+      1.5335288594542362e-11
+    ],
+    "screening_score": 1.2111376807945699e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 88,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 0,
+    "excitation": "((0, 8), (3, 9))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050539250732873756,
+    "optimal_theta_s_2p": -0.002761050641543339,
+    "optimal_cost": -13.641020603024048,
+    "state_energies": [
+      -7.863592916447467,
+      -7.732391548863387,
+      -7.732402583180021
+    ],
+    "delta_energies": [
+      -4.5132194870234343e-08,
+      -1.0923205449486773e-05,
+      -2.1957522054805167e-05
+    ],
+    "screening_score": 1.6278034726826408e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 89,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 2,
+    "excitation": "((0, 8), (3, 10))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.0505408156861507,
+    "optimal_theta_s_2p": -1.3541440347145627e-07,
+    "optimal_cost": -13.64100963294279,
+    "state_energies": [
+      -7.863592871297382,
+      -7.732380625667241,
+      -7.732380625667251
+    ],
+    "delta_energies": [
+      1.7889689729599922e-11,
+      -9.302780767939112e-12,
+      -9.285017199545109e-12
+    ],
+    "screening_score": 9.379005822810008e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 90,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 4,
+    "excitation": "((0, 8), (3, 11))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050540815686151534,
+    "optimal_theta_s_2p": -1.3541440357684072e-07,
+    "optimal_cost": -13.641009632942788,
+    "state_energies": [
+      -7.863592871297381,
+      -7.732380625667241,
+      -7.732380625667251
+    ],
+    "delta_energies": [
+      1.7891466086439323e-11,
+      -9.302780767939112e-12,
+      -9.285017199545109e-12
+    ],
+    "screening_score": 9.379023410501489e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 91,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 6,
+    "excitation": "((0, 8), (4, 9))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050540787676741056,
+    "optimal_theta_s_2p": -1.3538019592819125e-07,
+    "optimal_cost": -13.641009632942692,
+    "state_energies": [
+      -7.863592871297171,
+      -7.732380625667328,
+      -7.732380625667319
+    ],
+    "delta_energies": [
+      1.8101076193488552e-11,
+      -9.389822253069724e-12,
+      -9.352518759442319e-12
+    ],
+    "screening_score": 9.457605216030601e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 92,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 8,
+    "excitation": "((0, 8), (4, 10))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054040627839933,
+    "optimal_theta_s_2p": -0.005123050414398529,
+    "optimal_cost": -13.641038800281814,
+    "state_energies": [
+      -7.8635929863093486,
+      -7.732409665280756,
+      -7.732439087480713
+    ],
+    "delta_energies": [
+      -1.1499407648329907e-07,
+      -2.9039622818416433e-05,
+      -5.8461822746380676e-05
+    ],
+    "screening_score": 4.331868586451821e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 93,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 10,
+    "excitation": "((0, 8), (4, 11))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050541062227187676,
+    "optimal_theta_s_2p": -1.3565744136617014e-07,
+    "optimal_cost": -13.641009632943645,
+    "state_energies": [
+      -7.86359287129912,
+      -7.732380625666596,
+      -7.732380625666592
+    ],
+    "delta_energies": [
+      1.6152412740666477e-11,
+      -8.65796323523682e-12,
+      -8.625988812127616e-12
+    ],
+    "screening_score": 8.71633678325632e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 94,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 12,
+    "excitation": "((0, 8), (5, 9))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054078767674047,
+    "optimal_theta_s_2p": -1.3538019588829261e-07,
+    "optimal_cost": -13.641009632942692,
+    "state_energies": [
+      -7.863592871297173,
+      -7.732380625667328,
+      -7.732380625667319
+    ],
+    "delta_energies": [
+      1.8099299836649152e-11,
+      -9.389822253069724e-12,
+      -9.352518759442319e-12
+    ],
+    "screening_score": 9.457587628339121e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 95,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 14,
+    "excitation": "((0, 8), (5, 10))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054106222718722,
+    "optimal_theta_s_2p": -1.3565744199891053e-07,
+    "optimal_cost": -13.641009632943643,
+    "state_energies": [
+      -7.86359287129912,
+      -7.732380625666592,
+      -7.732380625666594
+    ],
+    "delta_energies": [
+      1.6152412740666477e-11,
+      -8.65441052155802e-12,
+      -8.627765168967017e-12
+    ],
+    "screening_score": 8.71545739868236e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 96,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 16,
+    "excitation": "((0, 8), (5, 11))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054040627839927,
+    "optimal_theta_s_2p": -0.005123050414398896,
+    "optimal_cost": -13.641038800281814,
+    "state_energies": [
+      -7.86359298630935,
+      -7.732409665280756,
+      -7.732439087480716
+    ],
+    "delta_energies": [
+      -1.1499407825965591e-07,
+      -2.9039622818416433e-05,
+      -5.846182274993339e-05
+    ],
+    "screening_score": 4.3318685866294566e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 97,
+    "parent_cluster_id": 70,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 19,
+    "excitation": "((6, 8), (9, 10))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054076432939656,
+    "optimal_theta_s_2p": -1.3537977507061504e-07,
+    "optimal_cost": -13.641009632942609,
+    "state_energies": [
+      -7.863592871297009,
+      -7.732380625667383,
+      -7.732380625667383
+    ],
+    "delta_energies": [
+      1.8262724665873975e-11,
+      -9.444889315091132e-12,
+      -9.416467605660728e-12
+    ],
+    "screening_score": 9.518124462410564e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 98,
+    "parent_cluster_id": 70,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 21,
+    "excitation": "((6, 8), (9, 11))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.0505407643293956,
+    "optimal_theta_s_2p": -1.3537977523975057e-07,
+    "optimal_cost": -13.641009632942609,
+    "state_energies": [
+      -7.863592871297009,
+      -7.732380625667385,
+      -7.732380625667386
+    ],
+    "delta_energies": [
+      1.8262724665873975e-11,
+      -9.446665671930532e-12,
+      -9.420020319339528e-12
+    ],
+    "screening_score": 9.520762616132446e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 99,
+    "parent_cluster_id": 70,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 23,
+    "excitation": "((6, 8), (10, 11))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054103971719859,
+    "optimal_theta_s_2p": -1.3566614489863953e-07,
+    "optimal_cost": -13.641009632943579,
+    "state_energies": [
+      -7.86359287129897,
+      -7.732380625666658,
+      -7.732380625666656
+    ],
+    "delta_energies": [
+      1.63016267151761e-11,
+      -8.72013572461583e-12,
+      -8.689937658346025e-12
+    ],
+    "screening_score": 8.78025045409177e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 100,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054434013785729,
+    "optimal_theta_s_2p": -2.0533121528770217e-07,
+    "optimal_cost": -13.641009632949075,
+    "state_energies": [
+      -7.8635928713152685,
+      -7.732380625657824,
+      -7.732380625657966
+    ],
+    "delta_energies": [
+      3.552713678800501e-15,
+      1.1368683772161603e-13,
+      0.0
+    ],
+    "screening_score": 5.63157881164317e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 101,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054036115931133,
+    "optimal_theta_s_2p": 0.00123429924781076,
+    "optimal_cost": -13.64101394453135,
+    "state_energies": [
+      -7.863592890032332,
+      -7.7323849136269684,
+      -7.732389297783187
+    ],
+    "delta_energies": [
+      -1.8717059901973698e-08,
+      -4.287969030514205e-06,
+      -8.672125220599014e-06
+    ],
+    "screening_score": 6.4160735605501285e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 102,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05053906243577475,
+    "optimal_theta_s_2p": -1.3505314592522633e-07,
+    "optimal_cost": -13.641009632934852,
+    "state_energies": [
+      -7.86359287128279,
+      -7.732380625671849,
+      -7.732380625671834
+    ],
+    "delta_energies": [
+      3.248246116527298e-11,
+      -1.3910650409343361e-11,
+      -1.3868017845197755e-11
+    ],
+    "screening_score": 1.4073424493983454e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 103,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05053906243577492,
+    "optimal_theta_s_2p": -1.350531459904953e-07,
+    "optimal_cost": -13.641009632934852,
+    "state_energies": [
+      -7.86359287128279,
+      -7.732380625671849,
+      -7.732380625671836
+    ],
+    "delta_energies": [
+      3.248246116527298e-11,
+      -1.3910650409343361e-11,
+      -1.3869794202037156e-11
+    ],
+    "screening_score": 1.4074303878557415e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 104,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050544412369978337,
+    "optimal_theta_s_2p": -0.003712690721422588,
+    "optimal_cost": -13.641021972164227,
+    "state_energies": [
+      -7.863592871315061,
+      -7.732395432716236,
+      -7.732380625657771
+    ],
+    "delta_energies": [
+      2.113864638886298e-13,
+      -1.4807058297705566e-05,
+      1.9539925233402755e-13
+    ],
+    "screening_score": 7.3302269788775e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 105,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050544417198965484,
+    "optimal_theta_s_2p": -0.0036926390093417923,
+    "optimal_cost": -13.641026418768577,
+    "state_energies": [
+      -7.863592871315533,
+      -7.732400501270852,
+      -7.732383299359058
+    ],
+    "delta_energies": [
+      -2.611244553918368e-13,
+      -1.9875612913722307e-05,
+      -2.6737010916377812e-06
+    ],
+    "screening_score": 1.1163026737912167e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 106,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054434039529909,
+    "optimal_theta_s_2p": -1.3534503859823598e-07,
+    "optimal_cost": -13.641009632949155,
+    "state_energies": [
+      -7.863592871315272,
+      -7.732380625657918,
+      -7.732380625657931
+    ],
+    "delta_energies": [
+      0.0,
+      1.9539925233402755e-14,
+      3.552713678800501e-14
+    ],
+    "screening_score": 2.726092179277612e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 107,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054434039529903,
+    "optimal_theta_s_2p": -1.3534503846206018e-07,
+    "optimal_cost": -13.641009632949155,
+    "state_energies": [
+      -7.863592871315272,
+      -7.732380625657918,
+      -7.732380625657931
+    ],
+    "delta_energies": [
+      0.0,
+      1.9539925233402755e-14,
+      3.552713678800501e-14
+    ],
+    "screening_score": 2.726092179277612e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 108,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 1,
+    "excitation": "((6, 2), (9, 3))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05053925462697939,
+    "optimal_theta_s_2p": -0.002758395439913673,
+    "optimal_cost": -13.641018773241935,
+    "state_energies": [
+      -7.863592916462632,
+      -7.732391548860549,
+      -7.732380625671424
+    ],
+    "delta_energies": [
+      -4.5147359628572303e-08,
+      -1.0923202610868543e-05,
+      -1.3457679415296298e-11
+    ],
+    "screening_score": 5.407979710762638e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 109,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 3,
+    "excitation": "((6, 2), (9, 4))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050540998036157636,
+    "optimal_theta_s_2p": -1.3618687382693263e-07,
+    "optimal_cost": -13.641009632943424,
+    "state_energies": [
+      -7.863592871298674,
+      -7.732380625666756,
+      -7.7323806256668
+    ],
+    "delta_energies": [
+      1.659827830735594e-11,
+      -8.817835350782843e-12,
+      -8.833822562337446e-12
+    ],
+    "screening_score": 8.90278390062743e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 110,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 5,
+    "excitation": "((6, 2), (9, 5))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054099803615611,
+    "optimal_theta_s_2p": -1.3618687546516212e-07,
+    "optimal_cost": -13.641009632943428,
+    "state_energies": [
+      -7.863592871298679,
+      -7.732380625666756,
+      -7.7323806256668
+    ],
+    "delta_energies": [
+      1.659294923683774e-11,
+      -8.817835350782843e-12,
+      -8.833822562337446e-12
+    ],
+    "screening_score": 8.902731137552991e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 111,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 7,
+    "excitation": "((6, 2), (10, 3))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054091176741216,
+    "optimal_theta_s_2p": -1.3597067485761512e-07,
+    "optimal_cost": -13.641009632943128,
+    "state_energies": [
+      -7.863592871298066,
+      -7.732380625666983,
+      -7.732380625667035
+    ],
+    "delta_energies": [
+      1.7205792346430826e-11,
+      -9.045209026226075e-12,
+      -9.068301665138279e-12
+    ],
+    "screening_score": 9.137438880343054e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 112,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 9,
+    "excitation": "((6, 2), (10, 4))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054155643672785,
+    "optimal_theta_s_2p": -0.005116482189738678,
+    "optimal_cost": -13.641033928519214,
+    "state_energies": [
+      -7.863592986410015,
+      -7.732409665246416,
+      -7.7323806256662655
+    ],
+    "delta_energies": [
+      -1.1509474262538788e-07,
+      -2.9039588477886014e-05,
+      -8.29913915367797e-12
+    ],
+    "screening_score": 1.4377177560335484e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 113,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 11,
+    "excitation": "((6, 2), (10, 5))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050541426110260836,
+    "optimal_theta_s_2p": -1.369245482153031e-07,
+    "optimal_cost": -13.641009632944812,
+    "state_energies": [
+      -7.863592871301573,
+      -7.732380625665635,
+      -7.732380625665674
+    ],
+    "delta_energies": [
+      1.3699263945454732e-11,
+      -7.696954185121285e-12,
+      -7.707612326157687e-12
+    ],
+    "screening_score": 7.761659302073301e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 114,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 13,
+    "excitation": "((6, 2), (11, 3))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054091176741194,
+    "optimal_theta_s_2p": -1.3597067466224189e-07,
+    "optimal_cost": -13.641009632943128,
+    "state_energies": [
+      -7.863592871298066,
+      -7.732380625666985,
+      -7.732380625667035
+    ],
+    "delta_energies": [
+      1.7205792346430826e-11,
+      -9.046985383065476e-12,
+      -9.068301665138279e-12
+    ],
+    "screening_score": 9.138318264917015e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 115,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 15,
+    "excitation": "((6, 2), (11, 4))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050541426110260516,
+    "optimal_theta_s_2p": -1.3692454796637027e-07,
+    "optimal_cost": -13.641009632944815,
+    "state_energies": [
+      -7.863592871301576,
+      -7.732380625665635,
+      -7.732380625665674
+    ],
+    "delta_energies": [
+      1.3695711231775931e-11,
+      -7.696954185121285e-12,
+      -7.707612326157687e-12
+    ],
+    "screening_score": 7.761624126690341e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 116,
+    "parent_cluster_id": 70,
+    "type": "OP-S-particle",
+    "spin_channel": "OP",
+    "scatterer_kind": "particle",
+    "operator_id": 17,
+    "excitation": "((6, 2), (11, 5))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054155643672882,
+    "optimal_theta_s_2p": -0.0051164821897392845,
+    "optimal_cost": -13.641033928519217,
+    "state_energies": [
+      -7.863592986410015,
+      -7.732409665246418,
+      -7.732380625666264
+    ],
+    "delta_energies": [
+      -1.1509474262538788e-07,
+      -2.903958847966237e-05,
+      -8.29736279683857e-12
+    ],
+    "screening_score": 1.4377177560335484e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 117,
+    "parent_cluster_id": 70,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 18,
+    "excitation": "((0, 2), (3, 4))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054088809828401,
+    "optimal_theta_s_2p": -1.3597831273319018e-07,
+    "optimal_cost": -13.641009632943042,
+    "state_energies": [
+      -7.8635928712978975,
+      -7.7323806256670435,
+      -7.732380625667099
+    ],
+    "delta_energies": [
+      1.737454624617385e-11,
+      -9.105605158765684e-12,
+      -9.132250511356688e-12
+    ],
+    "screening_score": 9.200666631210817e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 118,
+    "parent_cluster_id": 70,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 20,
+    "excitation": "((0, 2), (3, 5))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054088809828326,
+    "optimal_theta_s_2p": -1.359783124346009e-07,
+    "optimal_cost": -13.641009632943044,
+    "state_energies": [
+      -7.863592871297899,
+      -7.7323806256670435,
+      -7.732380625667099
+    ],
+    "delta_energies": [
+      1.737276988933445e-11,
+      -9.105605158765684e-12,
+      -9.132250511356688e-12
+    ],
+    "screening_score": 9.200649043519337e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 119,
+    "parent_cluster_id": 70,
+    "type": "SS-S-particle",
+    "spin_channel": "SS",
+    "scatterer_kind": "particle",
+    "operator_id": 22,
+    "excitation": "((0, 2), (4, 5))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054140286383396,
+    "optimal_theta_s_2p": -1.3694593502819666e-07,
+    "optimal_cost": -13.641009632944742,
+    "state_energies": [
+      -7.863592871301427,
+      -7.732380625665688,
+      -7.732380625665733
+    ],
+    "delta_energies": [
+      1.3844925206285552e-11,
+      -7.750244890303293e-12,
+      -7.766232101857895e-12
+    ],
+    "screening_score": 7.81850272093411e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 120,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054434013785713,
+    "optimal_theta_s_2p": -2.0533121594928233e-07,
+    "optimal_cost": -13.641009632949078,
+    "state_energies": [
+      -7.8635928713152685,
+      -7.732380625657828,
+      -7.732380625657966
+    ],
+    "delta_energies": [
+      3.552713678800501e-15,
+      1.1013412404281553e-13,
+      0.0
+    ],
+    "screening_score": 5.455701896851066e-14,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 121,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050539859212350324,
+    "optimal_theta_s_2p": 0.001231914176895865,
+    "optimal_cost": -13.641013221865052,
+    "state_energies": [
+      -7.863592890035597,
+      -7.7323849136354825,
+      -7.73238062566982
+    ],
+    "delta_energies": [
+      -1.8720324845844516e-08,
+      -4.287977544592536e-06,
+      -1.1853629189317871e-11
+    ],
+    "screening_score": 2.1229523785735854e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 122,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.050538406986906544,
+    "optimal_theta_s_2p": -1.344899971604096e-07,
+    "optimal_cost": -13.641009632931109,
+    "state_energies": [
+      -7.863592871276366,
+      -7.732380625673598,
+      -7.732380625673659
+    ],
+    "delta_energies": [
+      3.8905767496544286e-11,
+      -1.5660361896152608e-11,
+      -1.5692336319261813e-11
+    ],
+    "screening_score": 1.5906343349180846e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 123,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05053840698690645,
+    "optimal_theta_s_2p": -1.3448999741801602e-07,
+    "optimal_cost": -13.641009632931109,
+    "state_energies": [
+      -7.863592871276366,
+      -7.732380625673598,
+      -7.732380625673659
+    ],
+    "delta_energies": [
+      3.8905767496544286e-11,
+      -1.5660361896152608e-11,
+      -1.5692336319261813e-11
+    ],
+    "screening_score": 1.5906343349180846e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 124,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054441236997855,
+    "optimal_theta_s_2p": -0.003712690721420546,
+    "optimal_cost": -13.641021972164232,
+    "state_energies": [
+      -7.863592871315064,
+      -7.732395432716237,
+      -7.732380625657771
+    ],
+    "delta_energies": [
+      2.078337502098293e-13,
+      -1.4807058299481923e-05,
+      1.9539925233402755e-13
+    ],
+    "screening_score": 7.330226979721709e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 125,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054438401371922,
+    "optimal_theta_s_2p": -0.004024464998487541,
+    "optimal_cost": -13.641026309164559,
+    "state_energies": [
+      -7.8635928713154515,
+      -7.732400637116235,
+      -7.732380625657846
+    ],
+    "delta_energies": [
+      -1.794120407794253e-13,
+      -2.001145829666484e-05,
+      1.2079226507921703e-13
+    ],
+    "screening_score": 9.906662584675914e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 126,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054434046590571,
+    "optimal_theta_s_2p": -1.349016432923046e-07,
+    "optimal_cost": -13.641009632949162,
+    "state_energies": [
+      -7.863592871315274,
+      -7.732380625657924,
+      -7.732380625657966
+    ],
+    "delta_energies": [
+      -1.7763568394002505e-15,
+      1.4210854715202004e-14,
+      0.0
+    ],
+    "screening_score": 7.052664283163371e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 127,
+    "parent_cluster_id": 70,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.05054433978310562,
+    "optimal_theta_cluster_2p": -0.05054434046590261,
+    "optimal_theta_s_2p": -1.3490164340571216e-07,
+    "optimal_cost": -13.641009632949162,
+    "state_energies": [
+      -7.863592871315277,
+      -7.73238062565792,
+      -7.732380625657966
+    ],
+    "delta_energies": [
+      -5.329070518200751e-15,
+      1.7763568394002505e-14,
+      0.0
+    ],
+    "screening_score": 8.846608814042831e-15,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 128,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510470742769064,
+    "optimal_theta_s_2p": -6.506699042665206e-06,
+    "optimal_cost": -13.640386418487246,
+    "state_energies": [
+      -7.8628449445423,
+      -7.732380688755762,
+      -7.732380688866333
+    ],
+    "delta_energies": [
+      -2.169588952938284e-10,
+      9.947953572009283e-11,
+      -1.106137403894536e-11
+    ],
+    "screening_score": 5.687133052718552e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 129,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.0351091755376929,
+    "optimal_theta_s_2p": 0.0012346847061279213,
+    "optimal_cost": -13.640390722966568,
+    "state_energies": [
+      -7.8628449532643385,
+      -7.732384977963215,
+      -7.7323893633232865
+    ],
+    "delta_energies": [
+      -8.938997098084656e-09,
+      -4.2891079736762094e-06,
+      -8.674468015001935e-06
+    ],
+    "screening_score": 6.417700380505003e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 130,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.035111743723947465,
+    "optimal_theta_s_2p": -1.3677307226286212e-07,
+    "optimal_cost": -13.640386418399912,
+    "state_energies": [
+      -7.862844944336277,
+      -7.732380688857837,
+      -7.73238068885781
+    ],
+    "delta_energies": [
+      -1.0935252703347942e-11,
+      -2.595257342363766e-12,
+      -2.538413923502958e-12
+    ],
+    "screening_score": 2.6496912474919223e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 131,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510814531381598,
+    "optimal_theta_s_2p": -1.3531370824607786e-07,
+    "optimal_cost": -13.640386418407118,
+    "state_energies": [
+      -7.862844944340185,
+      -7.732380688862146,
+      -7.732380688862123
+    ],
+    "delta_energies": [
+      -1.4843237750028493e-11,
+      -6.9046990347487736e-12,
+      -6.851408329566766e-12
+    ],
+    "screening_score": 6.956916890750549e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 132,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.035108980587383126,
+    "optimal_theta_s_2p": -0.0037190484230587724,
+    "optimal_cost": -13.640398799917678,
+    "state_energies": [
+      -7.862844944340879,
+      -7.732395546674213,
+      -7.732380688861219
+    ],
+    "delta_energies": [
+      -1.553779327423399e-11,
+      -1.4857818971591996e-05,
+      -5.9472426983120386e-12
+    ],
+    "screening_score": 7.355359024549782e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 133,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510988338497062,
+    "optimal_theta_s_2p": -0.0036946664848748687,
+    "optimal_cost": -13.640403222662687,
+    "state_energies": [
+      -7.86284494434067,
+      -7.7324005870444905,
+      -7.732383358100669
+    ],
+    "delta_energies": [
+      -1.532818316718476e-11,
+      -1.9898189249190068e-05,
+      -2.669245397157738e-06
+    ],
+    "screening_score": 1.117199750144132e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 134,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.035109496190118245,
+    "optimal_theta_s_2p": -1.355553298275445e-07,
+    "optimal_cost": -13.640386418406123,
+    "state_energies": [
+      -7.862844944340737,
+      -7.732380688860554,
+      -7.732380688860558
+    ],
+    "delta_energies": [
+      -1.539568472708197e-11,
+      -5.313083306646149e-12,
+      -5.286437954055145e-12
+    ],
+    "screening_score": 5.39972027487274e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 135,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.035109496190118356,
+    "optimal_theta_s_2p": -1.3555532991775011e-07,
+    "optimal_cost": -13.640386418406123,
+    "state_energies": [
+      -7.862844944340737,
+      -7.732380688860554,
+      -7.73238068886056
+    ],
+    "delta_energies": [
+      -1.539568472708197e-11,
+      -5.313083306646149e-12,
+      -5.288214310894546e-12
+    ],
+    "screening_score": 5.400599659446701e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 136,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.035104707427689834,
+    "optimal_theta_s_2p": -6.506699043250241e-06,
+    "optimal_cost": -13.640386418487251,
+    "state_energies": [
+      -7.862844944542302,
+      -7.732380688755765,
+      -7.732380688866333
+    ],
+    "delta_energies": [
+      -2.169606716506678e-10,
+      9.947598300641403e-11,
+      -1.106137403894536e-11
+    ],
+    "screening_score": 5.686958934572908e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 137,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510849720286683,
+    "optimal_theta_s_2p": 0.0012323364642762957,
+    "optimal_cost": -13.640390000106926,
+    "state_energies": [
+      -7.8628449532678575,
+      -7.732384977974273,
+      -7.732380688861798
+    ],
+    "delta_energies": [
+      -8.942516060983507e-09,
+      -4.289119031497535e-06,
+      -6.52633502795652e-12
+    ],
+    "screening_score": 2.1234180238385064e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 138,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03511136842422261,
+    "optimal_theta_s_2p": -1.3661538972678001e-07,
+    "optimal_cost": -13.640386418401345,
+    "state_energies": [
+      -7.86284494433749,
+      -7.732380688858288,
+      -7.732380688858357
+    ],
+    "delta_energies": [
+      -1.2148504424658313e-11,
+      -3.0464519795714295e-12,
+      -3.085531830038235e-12
+    ],
+    "screening_score": 3.155917771338035e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 139,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510735394418989,
+    "optimal_theta_s_2p": -1.3467327799644713e-07,
+    "optimal_cost": -13.64038641840678,
+    "state_energies": [
+      -7.862844944338726,
+      -7.732380688863095,
+      -7.732380688863162
+    ],
+    "delta_energies": [
+      -1.3384848784880887e-11,
+      -7.853273586988507e-12,
+      -7.890577080615913e-12
+    ],
+    "screening_score": 7.926508734307939e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 140,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510898058738378,
+    "optimal_theta_s_2p": -0.0037190484230581865,
+    "optimal_cost": -13.640398799917682,
+    "state_energies": [
+      -7.862844944340883,
+      -7.732395546674213,
+      -7.732380688861219
+    ],
+    "delta_energies": [
+      -1.554134598791279e-11,
+      -1.4857818971591996e-05,
+      -5.9472426983120386e-12
+    ],
+    "screening_score": 7.355359024584958e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 141,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510937495712456,
+    "optimal_theta_s_2p": -0.004026755670568557,
+    "optimal_cost": -13.640403113610903,
+    "state_energies": [
+      -7.8628449443410355,
+      -7.732400723105971,
+      -7.732380688860746
+    ],
+    "delta_energies": [
+      -1.5694112676101213e-11,
+      -2.003425072949483e-05,
+      -5.474731779031572e-12
+    ],
+    "screening_score": 9.917948771341021e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 142,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.035108986073668955,
+    "optimal_theta_s_2p": -1.3508918668306107e-07,
+    "optimal_cost": -13.64038641840675,
+    "state_energies": [
+      -7.86284494434081,
+      -7.732380688861169,
+      -7.732380688861213
+    ],
+    "delta_energies": [
+      -1.546851535749738e-11,
+      -5.927702773078636e-12,
+      -5.941913627793838e-12
+    ],
+    "screening_score": 6.029201340605159e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 143,
+    "parent_cluster_id": 80,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.035113951609947236,
+    "optimal_theta_cluster_2p": -0.03510898607366385,
+    "optimal_theta_s_2p": -1.3508918630554187e-07,
+    "optimal_cost": -13.64038641840675,
+    "state_energies": [
+      -7.862844944340808,
+      -7.732380688861169,
+      -7.732380688861213
+    ],
+    "delta_energies": [
+      -1.546673900065798e-11,
+      -5.927702773078636e-12,
+      -5.941913627793838e-12
+    ],
+    "screening_score": 6.02918375291368e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 144,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510470742769069,
+    "optimal_theta_s_2p": -6.506699042727656e-06,
+    "optimal_cost": -13.640386418487246,
+    "state_energies": [
+      -7.8628449445423,
+      -7.732380688755762,
+      -7.732380688866331
+    ],
+    "delta_energies": [
+      -2.169588952938284e-10,
+      9.947953572009283e-11,
+      -1.105959768210596e-11
+    ],
+    "screening_score": 5.687045114261156e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 145,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510917553769357,
+    "optimal_theta_s_2p": 0.001234684706128142,
+    "optimal_cost": -13.64039072296657,
+    "state_energies": [
+      -7.862844953264342,
+      -7.732384977963215,
+      -7.732389363323285
+    ],
+    "delta_energies": [
+      -8.939000650798334e-09,
+      -4.2891079736762094e-06,
+      -8.674468013225578e-06
+    ],
+    "screening_score": 6.4177003796607935e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 146,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510814531381639,
+    "optimal_theta_s_2p": -1.3531370839938404e-07,
+    "optimal_cost": -13.640386418407116,
+    "state_energies": [
+      -7.862844944340183,
+      -7.732380688862144,
+      -7.732380688862121
+    ],
+    "delta_energies": [
+      -1.4841461393189093e-11,
+      -6.902922677909373e-12,
+      -6.849631972727366e-12
+    ],
+    "screening_score": 6.9551405339111486e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 147,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03511174372394739,
+    "optimal_theta_s_2p": -1.3677307205491214e-07,
+    "optimal_cost": -13.640386418399913,
+    "state_energies": [
+      -7.86284494433628,
+      -7.732380688857835,
+      -7.732380688857808
+    ],
+    "delta_energies": [
+      -1.0938805417026742e-11,
+      -2.5934809855243657e-12,
+      -2.5366375666635577e-12
+    ],
+    "screening_score": 2.647967653726959e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 148,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510898058738427,
+    "optimal_theta_s_2p": -0.00371904842305906,
+    "optimal_cost": -13.64039879991768,
+    "state_energies": [
+      -7.862844944340879,
+      -7.732395546674215,
+      -7.732380688861217
+    ],
+    "delta_energies": [
+      -1.553779327423399e-11,
+      -1.4857818973368353e-05,
+      -5.945466341472638e-12
+    ],
+    "screening_score": 7.355359024549782e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 149,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510988338497119,
+    "optimal_theta_s_2p": -0.0036946664848741483,
+    "optimal_cost": -13.640403222662686,
+    "state_energies": [
+      -7.862844944340666,
+      -7.7324005870444905,
+      -7.732383358100672
+    ],
+    "delta_energies": [
+      -1.532463045350596e-11,
+      -1.9898189249190068e-05,
+      -2.6692454007104516e-06
+    ],
+    "screening_score": 1.1171997503164915e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 150,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510949619011873,
+    "optimal_theta_s_2p": -1.3555532968963398e-07,
+    "optimal_cost": -13.64038641840612,
+    "state_energies": [
+      -7.862844944340737,
+      -7.732380688860551,
+      -7.7323806888605615
+    ],
+    "delta_energies": [
+      -1.539568472708197e-11,
+      -5.309530592967349e-12,
+      -5.289990667733946e-12
+    ],
+    "screening_score": 5.39972027487274e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 151,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510949619011884,
+    "optimal_theta_s_2p": -1.3555533015453987e-07,
+    "optimal_cost": -13.640386418406123,
+    "state_energies": [
+      -7.862844944340737,
+      -7.732380688860554,
+      -7.732380688860558
+    ],
+    "delta_energies": [
+      -1.539568472708197e-11,
+      -5.313083306646149e-12,
+      -5.286437954055145e-12
+    ],
+    "screening_score": 5.39972027487274e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 152,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 0,
+    "excitation": "((0, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510470742769038,
+    "optimal_theta_s_2p": -6.506699043465781e-06,
+    "optimal_cost": -13.640386418487248,
+    "state_energies": [
+      -7.8628449445422985,
+      -7.732380688755765,
+      -7.732380688866331
+    ],
+    "delta_energies": [
+      -2.16957118936989e-10,
+      9.947598300641403e-11,
+      -1.105959768210596e-11
+    ],
+    "screening_score": 5.686867478577216e-11,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 153,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 2,
+    "excitation": "((0, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510849720286718,
+    "optimal_theta_s_2p": 0.0012323364642761918,
+    "optimal_cost": -13.640390000106922,
+    "state_energies": [
+      -7.862844953267856,
+      -7.732384977974271,
+      -7.732380688861796
+    ],
+    "delta_energies": [
+      -8.942514284626668e-09,
+      -4.289119029721178e-06,
+      -6.52455867111712e-12
+    ],
+    "screening_score": 2.123418022062149e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 154,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 4,
+    "excitation": "((0, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510735394419098,
+    "optimal_theta_s_2p": -1.346732775811977e-07,
+    "optimal_cost": -13.640386418406779,
+    "state_energies": [
+      -7.8628449443387245,
+      -7.732380688863095,
+      -7.732380688863162
+    ],
+    "delta_energies": [
+      -1.3383072428041487e-11,
+      -7.853273586988507e-12,
+      -7.890577080615913e-12
+    ],
+    "screening_score": 7.92649114661646e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 155,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 6,
+    "excitation": "((0, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.035111368424222376,
+    "optimal_theta_s_2p": -1.3661538996031716e-07,
+    "optimal_cost": -13.640386418401347,
+    "state_energies": [
+      -7.862844944337492,
+      -7.732380688858286,
+      -7.732380688858357
+    ],
+    "delta_energies": [
+      -1.2150280781497713e-11,
+      -3.0446756227320293e-12,
+      -3.085531830038235e-12
+    ],
+    "screening_score": 3.1550559744555538e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 156,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 8,
+    "excitation": "((1, 6), (2, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.0351089805873834,
+    "optimal_theta_s_2p": -0.003719048423058434,
+    "optimal_cost": -13.640398799917682,
+    "state_energies": [
+      -7.862844944340883,
+      -7.732395546674215,
+      -7.732380688861217
+    ],
+    "delta_energies": [
+      -1.554134598791279e-11,
+      -1.4857818973368353e-05,
+      -5.945466341472638e-12
+    ],
+    "screening_score": 7.355359024584958e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 157,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 10,
+    "excitation": "((1, 6), (3, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510937495712537,
+    "optimal_theta_s_2p": -0.004026755670568763,
+    "optimal_cost": -13.640403113610903,
+    "state_energies": [
+      -7.8628449443410355,
+      -7.732400723105971,
+      -7.732380688860743
+    ],
+    "delta_energies": [
+      -1.5694112676101213e-11,
+      -2.003425072949483e-05,
+      -5.4711790653527714e-12
+    ],
+    "screening_score": 9.91794876958225e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 158,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 12,
+    "excitation": "((1, 6), (4, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510898607366423,
+    "optimal_theta_s_2p": -1.3508918671211768e-07,
+    "optimal_cost": -13.640386418406749,
+    "state_energies": [
+      -7.862844944340808,
+      -7.732380688861169,
+      -7.73238068886121
+    ],
+    "delta_energies": [
+      -1.546673900065798e-11,
+      -5.927702773078636e-12,
+      -5.938360914115037e-12
+    ],
+    "screening_score": 6.027424983765759e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 159,
+    "parent_cluster_id": 85,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 14,
+    "excitation": "((1, 6), (5, 7))",
+    "optimal_theta_cluster_1p": -0.0351139516099476,
+    "optimal_theta_cluster_2p": -0.03510898607366808,
+    "optimal_theta_s_2p": -1.3508918631334813e-07,
+    "optimal_cost": -13.640386418406752,
+    "state_energies": [
+      -7.862844944340812,
+      -7.732380688861169,
+      -7.73238068886121
+    ],
+    "delta_energies": [
+      -1.547029171433678e-11,
+      -5.927702773078636e-12,
+      -5.938360914115037e-12
+    ],
+    "screening_score": 6.027460159148718e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 160,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.0031137552977020424,
+    "optimal_theta_s_2p": -2.177766929508957e-07,
+    "optimal_cost": -13.6397316131714,
+    "state_energies": [
+      -7.862048208893744,
+      -7.732391656598517,
+      -7.732380703134175
+    ],
+    "delta_energies": [
+      -1.4344081478157023e-11,
+      1.4455991959039238e-11,
+      5.329070518200751e-15
+    ],
+    "screening_score": 7.301090425307217e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 161,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.0031137226558746937,
+    "optimal_theta_s_2p": 0.0012349822281445897,
+    "optimal_cost": -13.639735910534226,
+    "state_energies": [
+      -7.862048208876236,
+      -7.732395945995386,
+      -7.732389377694475
+    ],
+    "delta_energies": [
+      3.163691530971846e-12,
+      -4.289382413702469e-06,
+      -8.674560294963385e-06
+    ],
+    "screening_score": 6.41779345145529e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 162,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.0031137235213669853,
+    "optimal_theta_s_2p": -1.3667849545510521e-07,
+    "optimal_cost": -13.639731613171433,
+    "state_energies": [
+      -7.862048208877128,
+      -7.7323916566151825,
+      -7.7323807031340825
+    ],
+    "delta_energies": [
+      2.2719603975929203e-12,
+      -2.2097879082139116e-12,
+      9.769962616701378e-14
+    ],
+    "screening_score": 1.1648152189766256e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 163,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.003113723521367189,
+    "optimal_theta_s_2p": -1.3667849588054615e-07,
+    "optimal_cost": -13.639731613171435,
+    "state_energies": [
+      -7.862048208877128,
+      -7.732391656615186,
+      -7.732380703134081
+    ],
+    "delta_energies": [
+      2.2719603975929203e-12,
+      -2.213340621892712e-12,
+      9.947598300641403e-14
+    ],
+    "screening_score": 1.167453372698507e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 164,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.0031136206767446153,
+    "optimal_theta_s_2p": -0.0037188013137857633,
+    "optimal_cost": -13.639743993736822,
+    "state_energies": [
+      -7.862048207723302,
+      -7.7324065144474625,
+      -7.732380703134203
+    ],
+    "delta_energies": [
+      1.156097440002668e-09,
+      -1.4857834489845345e-05,
+      -2.3092638912203256e-14
+    ],
+    "screening_score": 7.355375066775636e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 165,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.003113686062940395,
+    "optimal_theta_s_2p": -0.0036942668894203424,
+    "optimal_cost": -13.63974841538794,
+    "state_energies": [
+      -7.862048208402665,
+      -7.732411554141181,
+      -7.7323833592168
+    ],
+    "delta_energies": [
+      4.767350958445604e-10,
+      -1.989752820819035e-05,
+      -2.6560826196231346e-06
+    ],
+    "screening_score": 1.1165158595304657e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 166,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.003113733898734107,
+    "optimal_theta_s_2p": -1.3534507155863254e-07,
+    "optimal_cost": -13.639731613171474,
+    "state_energies": [
+      -7.862048208882562,
+      -7.732391656609793,
+      -7.732380703134145
+    ],
+    "delta_energies": [
+      -3.161915174132446e-12,
+      3.1796787425264483e-12,
+      3.552713678800501e-14
+    ],
+    "screening_score": 1.6229921697015358e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 167,
+    "parent_cluster_id": 64,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.0031137278603918465,
+    "optimal_theta_cluster_2p": -0.0031137227239625056,
+    "optimal_theta_s_2p": -9.502251165797003e-08,
+    "optimal_cost": -13.639731613171481,
+    "state_energies": [
+      -7.862048208876716,
+      -7.732391656615646,
+      -7.7323807031341625
+    ],
+    "delta_energies": [
+      2.6840751843337785e-12,
+      -2.673417043297377e-12,
+      1.7763568394002505e-14
+    ],
+    "screening_score": 1.3588426313752748e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 168,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 1,
+    "excitation": "((6, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.0031137552977019384,
+    "optimal_theta_s_2p": -2.17776693199178e-07,
+    "optimal_cost": -13.639731613171396,
+    "state_energies": [
+      -7.862048208893742,
+      -7.732391656598515,
+      -7.732380703134177
+    ],
+    "delta_energies": [
+      -1.4344081478157023e-11,
+      1.4454215602199838e-11,
+      5.329070518200751e-15
+    ],
+    "screening_score": 7.300211040733256e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 169,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 3,
+    "excitation": "((6, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.0031137226558747653,
+    "optimal_theta_s_2p": 0.0012349822281445073,
+    "optimal_cost": -13.639735910534228,
+    "state_energies": [
+      -7.862048208876236,
+      -7.732395945995386,
+      -7.732389377694479
+    ],
+    "delta_energies": [
+      3.161915174132446e-12,
+      -4.289382417255183e-06,
+      -8.674560296739742e-06
+    ],
+    "screening_score": 6.417793454075856e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 170,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 5,
+    "excitation": "((6, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.0031137235213668873,
+    "optimal_theta_s_2p": -1.366784952764287e-07,
+    "optimal_cost": -13.639731613171437,
+    "state_energies": [
+      -7.862048208877128,
+      -7.732391656615188,
+      -7.732380703134084
+    ],
+    "delta_energies": [
+      2.27018404075352e-12,
+      -2.218669692410913e-12,
+      9.769962616701378e-14
+    ],
+    "screening_score": 1.169194554154949e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 171,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 7,
+    "excitation": "((6, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.003113723521367128,
+    "optimal_theta_s_2p": -1.366784957912079e-07,
+    "optimal_cost": -13.639731613171435,
+    "state_energies": [
+      -7.862048208877128,
+      -7.732391656615184,
+      -7.732380703134081
+    ],
+    "delta_energies": [
+      2.27018404075352e-12,
+      -2.2151169787321123e-12,
+      1.0125233984581428e-13
+    ],
+    "screening_score": 1.169194554154949e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 172,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 9,
+    "excitation": "((7, 0), (8, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.0031136206029756786,
+    "optimal_theta_s_2p": -0.0037188013134051394,
+    "optimal_cost": -13.63974399373684,
+    "state_energies": [
+      -7.862048207723267,
+      -7.732406514447519,
+      -7.732380703134203
+    ],
+    "delta_energies": [
+      1.1561311907826166e-09,
+      -1.4857834550241478e-05,
+      -2.1316282072803006e-14
+    ],
+    "screening_score": 7.355375096129493e-06,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 173,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 11,
+    "excitation": "((7, 0), (9, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.0031136862764733065,
+    "optimal_theta_s_2p": -0.003694266900531407,
+    "optimal_cost": -13.639748415387933,
+    "state_energies": [
+      -7.862048208402773,
+      -7.732411554141074,
+      -7.732383359216713
+    ],
+    "delta_energies": [
+      4.766249617205176e-10,
+      -1.9897528105161655e-05,
+      -2.6560825308052927e-06
+    ],
+    "screening_score": 1.1165158499240683e-05,
+    "threshold": 5e-07,
+    "selected": true
+  },
+  {
+    "candidate_id": 174,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 13,
+    "excitation": "((7, 0), (10, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.003113722674341916,
+    "optimal_theta_s_2p": -9.502156703236323e-08,
+    "optimal_cost": -13.63973161317148,
+    "state_energies": [
+      -7.862048208876687,
+      -7.732391656615673,
+      -7.7323807031341625
+    ],
+    "delta_energies": [
+      2.7107205369247822e-12,
+      -2.7036151095671812e-12,
+      1.9539925233402755e-14
+    ],
+    "screening_score": 1.3749353690787521e-12,
+    "threshold": 5e-07,
+    "selected": false
+  },
+  {
+    "candidate_id": 175,
+    "parent_cluster_id": 69,
+    "type": "OP-S-hole",
+    "spin_channel": "OP",
+    "scatterer_kind": "hole",
+    "operator_id": 15,
+    "excitation": "((7, 0), (11, 1))",
+    "optimal_theta_cluster_1p": -0.003113727860391971,
+    "optimal_theta_cluster_2p": -0.0031137338987346596,
+    "optimal_theta_s_2p": -1.3534507057894746e-07,
+    "optimal_cost": -13.639731613171472,
+    "state_energies": [
+      -7.86204820888256,
+      -7.732391656609793,
+      -7.732380703134143
+    ],
+    "delta_energies": [
+      -3.161915174132446e-12,
+      3.176126028847648e-12,
+      3.907985046680551e-14
+    ],
+    "screening_score": 1.622992169701536e-12,
+    "threshold": 5e-07,
+    "selected": false
+  }
+]
