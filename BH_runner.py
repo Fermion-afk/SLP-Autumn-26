@@ -7,17 +7,22 @@ from revamped import ss_compass_vqe
 
 
 def main() -> None:
-    chk_file = Path("bh_eq_nano.chk.npz")
+    base_dir = Path(__file__).resolve().parent
+    chk_file = base_dir / "bh_eq_nano.chk.npz"
+    log_file = base_dir / "bh_eq_nano.log"
+    screening_file = base_dir / "bh_eq_screening.json"
+
     if chk_file.exists():
-        solver = ss_compass_vqe.resume(chk_file)
+        solver = ss_compass_vqe.resume(chk_file, log_file=log_file)
     else:
-        solver = ss_compass_vqe(coordinates="B 0.0 0.0 0.0; H 0.0 0.0 1.2324", spin=0, charge=0, basis_set="sto-3g", weights=[10 / 12, 10 / 12, 1 / 12], screening_weights=[1 / 101, 50 / 101, 50 / 101], no_init_states=3, threshold=[1e-6, 5e-7], nfc=False, log_file="bh_eq_nano.log")
+        solver = ss_compass_vqe(coordinates="B 0.0 0.0 0.0; H 0.0 0.0 1.2324", spin=0, charge=0, basis_set="sto-3g", weights=[10 / 12, 10 / 12, 1 / 12], screening_weights=[1 / 101, 50 / 101, 50 / 101], no_init_states=3, threshold=[1e-6, 5e-7], nfc=False, log_file=log_file)
 
     results = solver.run(compute_exact=True)
 
-    screening_report = {"job_id": solver.job_id, "cluster_screening": solver.cluster_screening_data, "s_screening": solver.s_screening_data}
-    with open("bh_eq_screening.json", "w", encoding="utf-8") as fh:
-        json.dump(screening_report, fh, indent=2)
+    if solver.cluster_screening_data or solver.s_screening_data or not screening_file.exists():
+        screening_report = {"job_id": solver.job_id, "cluster_screening": solver.cluster_screening_data, "s_screening": solver.s_screening_data}
+        with open(screening_file, "w", encoding="utf-8") as fh:
+            json.dump(screening_report, fh, indent=2)
 
     print("\nFinal Energies (Ha):", np.array2string(results["state_energies"], precision=10))
     if solver.exact_energies is not None:

@@ -5,10 +5,12 @@ from pathlib import Path
 import numpy as np
 from revamped import ss_compass_vqe
 
+
 def main() -> None:
     base_dir = Path(__file__).resolve().parent
     chk_file = base_dir / "lih_eq_nano.chk.npz"
     log_file = base_dir / "lih_eq_nano.log"
+    screening_file = base_dir / "lih_eq_screening.json"
 
     if chk_file.exists():
         solver = ss_compass_vqe.resume(chk_file, log_file=log_file)
@@ -17,9 +19,10 @@ def main() -> None:
 
     results = solver.run(compute_exact=True)
 
-    screening_report = {"job_id": solver.job_id, "cluster_screening": solver.cluster_screening_data, "s_screening": solver.s_screening_data}
-    with open(base_dir / "lih_eq_screening.json", "w", encoding="utf-8") as fh:
-        json.dump(screening_report, fh, indent=2)
+    if solver.cluster_screening_data or solver.s_screening_data or not screening_file.exists():
+        screening_report = {"job_id": solver.job_id, "cluster_screening": solver.cluster_screening_data, "s_screening": solver.s_screening_data}
+        with open(screening_file, "w", encoding="utf-8") as fh:
+            json.dump(screening_report, fh, indent=2)
 
     print("\nFinal Energies (Ha):", np.array2string(results["state_energies"], precision=10))
     if solver.exact_energies is not None:
