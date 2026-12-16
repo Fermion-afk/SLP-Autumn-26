@@ -8,14 +8,14 @@ from revamped import ss_compass_vqe
 
 def main() -> None:
     base_dir = Path(__file__).resolve().parent
-    chk_file = base_dir / "bh_eq_nano.chk.npz"
-    log_file = base_dir / "bh_eq_nano.log"
-    screening_file = base_dir / "bh_eq_screening.json"
+    chk_file = base_dir / "beh2_eq_nano.chk.npz"
+    log_file = base_dir / "beh2_eq_nano.log"
+    screening_file = base_dir / "beh2_eq_screening.json"
 
     if chk_file.exists():
         solver = ss_compass_vqe.resume(chk_file, log_file=log_file)
     else:
-        solver = ss_compass_vqe(coordinates="B 0.0 0.0 0.0; H 0.0 0.0 1.2324", spin=0, charge=0, basis_set="sto-3g", weights=[10 / 12, 10 / 12, 1 / 12], screening_weights=[1 / 101, 50 / 101, 50 / 101], no_init_states=3, threshold=[1e-6, 5e-7], nfc=False, log_file=log_file)
+        solver = ss_compass_vqe(coordinates="H 0.0 0.0 -1.3264; Be 0.0 0.0 0.0; H 0.0 0.0 1.3264", spin=0, charge=0, basis_set="sto-3g", weights=[10 / 12, 10 / 12, 1 / 12], screening_weights=[1 / 101, 50 / 101, 50 / 101], no_init_states=3, threshold=[1e-6, 5e-7], nfc=False, log_file=log_file)
 
     results = solver.run(compute_exact=True)
 

@@ -73,6 +73,9 @@ class ss_compass_vqe:
         self.log_path = Path(log_file) if log_file is not None else Path(f"ss_compass_vqe_{self.job_id}.log")
         self.chk_path = self.log_path.with_name(self.log_path.stem + ".chk.npz")
         self._log_fh = None
+        self._stdout_alive = True
+        if hasattr(signal, "SIGHUP"):
+            signal.signal(signal.SIGHUP, signal.SIG_IGN)
         self._current_stage = "INIT"
         self._completed_stage: str | None = None
         self._run_start: float | None = None
@@ -181,8 +184,12 @@ class ss_compass_vqe:
         assert self._log_fh is not None
         self._log_fh.write(line + "\n")
         self._log_fh.flush()
-        if also_stdout:
-            print(line, flush=True)
+        os.fsync(self._log_fh.fileno())
+        if also_stdout and self._stdout_alive:
+            try:
+                print(line, flush=True)
+            except OSError:
+                self._stdout_alive = False
 
     def _log_stage_header(self, stage_name: str) -> None:
         self._current_stage = stage_name
