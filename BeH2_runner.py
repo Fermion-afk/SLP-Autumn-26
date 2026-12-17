@@ -15,7 +15,7 @@ def main() -> None:
     if chk_file.exists():
         solver = ss_compass_vqe.resume(chk_file, log_file=log_file)
     else:
-        solver = ss_compass_vqe(coordinates="H 0.0 0.0 -1.3264; Be 0.0 0.0 0.0; H 0.0 0.0 1.3264", spin=0, charge=0, basis_set="sto-3g", weights=[10 / 12, 10 / 12, 1 / 12], screening_weights=[1 / 101, 50 / 101, 50 / 101], no_init_states=3, threshold=[1e-6, 5e-7], nfc=False, log_file=log_file)
+        solver = ss_compass_vqe(coordinates="H 0.0 0.0 -1.3264; Be 0.0 0.0 0.0; H 0.0 0.0 1.3264", spin=0, charge=0, basis_set="sto-3g", weights=[10 / 12, 1 / 12, 1 / 12], screening_weights=[1 / 101, 50 / 101, 50 / 101], no_init_states=3, threshold=[1e-6, 5e-7], nfc=False, log_file=log_file)
 
     results = solver.run(compute_exact=True)
 

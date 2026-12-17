@@ -1,0 +1,92 @@
+nohup: ignoring input
+**************************************************************************
+ SS-COMPASS-VQE  |  Subspace-Search Commutativity-Screened VQE
+ Job ID: 16.12.2026.21.51.29  |  Started: 2026-12-16 21:51:29 IST  |  Workers: 12
+**************************************************************************
+--------------------------------------------------------------------------
+ # RHF/sto-3g  NFC=False  NIS=3  Thresh=(1.00e-06, 5.00e-07)
+   NOON_Cutoffs = (1.90, 0.10)
+   Weights      = [0.833333 0.083333 0.083333]
+   Scr_Weights  = [0.009901 0.49505  0.49505 ]
+--------------------------------------------------------------------------
+ Charge =  0   Multiplicity = 1 (2S = 0)
+ Checkpoint file: /home/theomolsci/Desktop/Rithvik/SLP-Autumn-26/beh2_eq_nano.chk.npz
+--------------------------------------------------------------------------
+
+==========================================================================
+ [Stage 1/9] Entering HF_SOLVER  (2026-12-16 21:51:29 IST)
+==========================================================================
+ SCF Done:  E(RHF) =   -15.560312342812 Ha  |  Active MOs = 7 (Core = 0)
+ Active Electrons: N_alpha = 3, N_beta = 3 (Total N = 6)
+ Nuclear Repulsion =   3.391138640546 Ha  |  Shift =   3.391138640546 Ha
+ HF_SOLVER completed in 1.89 s.
+
+==========================================================================
+ [Stage 2/9] Entering initialize_states  (2026-12-16 21:51:31 IST)
+==========================================================================
+ Spin sectors explored (N=6): [(2, 4), (3, 3), (4, 2)]
+ CSF-closed fixed-N CIS determinant space dimension: 49
+   Root           E_SCI (Ha)     Delta_E (Ha)      <S^2>   Mult
+   ----   ------------------   --------------   --------   ----
+      0     -15.560312342812       0.00000000     0.0000      1
+      1     -15.283172989997       0.27713935     2.0000      3
+      2     -15.283172989997       0.27713935     2.0000      3
+ initialize_states completed in 0.36 s.
+
+==========================================================================
+ [Stage 3/9] Entering compute_1rdm  (2026-12-16 21:51:32 IST)
+==========================================================================
+ 1-RDM state-averaged over degenerate root(s) [1, 2, 3, 4, 5, 6] (g=6, E=-15.2831729900 Ha)
+    NO         NOON   Class              Spin-Orbitals (a, b)
+   ---   ----------   ----------------   --------------------
+     0     2.000000   O_I (Inact-Occ)    (0, 7)
+     1     2.000000   O_I (Inact-Occ)    (1, 8)
+     2     1.000000   O_A (Act-Occ)      (2, 9)
+     3     0.500000   V_A (Act-Virt)     (3, 10)
+     4     0.500000   V_A (Act-Virt)     (4, 11)
+     5     0.000000   V_I (Inact-Virt)   (5, 12)
+     6     0.000000   V_I (Inact-Virt)   (6, 13)
+ Unitary NO-basis invariance check: max |E_NO - E_SCI| = 5.04e-13 Ha
+ Compiled 3 sparse Givens circuits on 14 NO qubits.
+ compute_1rdm completed in 3.92 s.
+
+==========================================================================
+ [Stage 4/9] Entering compute_exact_spectrum  (2026-12-16 21:51:36 IST)
+==========================================================================
+ Fixed-N Hilbert space dimension (N=6, 2M=14): 3003
+   Exact Root  0:   -15.595176868923 Ha  |  <S^2> =   0.0000  |  Mult = 1
+   Exact Root  1:   -15.332594428577 Ha  |  <S^2> =   2.0000  |  Mult = 3
+   Exact Root  2:   -15.332594428577 Ha  |  <S^2> =   2.0000  |  Mult = 3
+ compute_exact_spectrum completed in 3.62 s.
+
+==========================================================================
+ [Stage 5/9] Entering pool_creator  (2026-12-16 21:51:39 IST)
+==========================================================================
+ NO-Basis Operator Pools (OP + SS Scatterers, Active CSO = [2, 9, 3, 4, 10, 11]):
+   Clusters = 208 (Singles = 26, Doubles = 182)  |  Sh = 56 (OP = 48, SS = 8)  |  Sp = 40 (OP = 32, SS = 8)
+ pool_creator completed in 1.80 s.
+
+==========================================================================
+ [Stage 7/9] Entering screener  (2026-12-16 21:51:41 IST)
+==========================================================================
+ --- Submethod 5a: _screen_clusters (pool=208, threshold=1.00e-06, workers=12) ---
+   Cluster progress: 1/208 (0.5%)
+   Cluster progress: 20/208 (9.6%)
+   Cluster progress: 40/208 (19.2%)
+   Cluster progress: 60/208 (28.8%)
+   Cluster progress: 80/208 (38.5%)
+   Cluster progress: 100/208 (48.1%)
+   Cluster progress: 120/208 (57.7%)
+   Cluster progress: 140/208 (67.3%)
+   Cluster progress: 160/208 (76.9%)
+   Cluster progress: 180/208 (86.5%)
+   Cluster progress: 200/208 (96.2%)
+   Cluster progress: 208/208 (100.0%)
+ Saved Cluster screening data to /home/theomolsci/Desktop/Rithvik/SLP-Autumn-26/beh2_eq_nano_cluster_screening.json
+ _screen_clusters accepted 38/208 (Singles = 6, Doubles = 32) in 7574.39 s.
+ --- Submethod 5b: _screen_s (candidates=704, cached=0, pending=704, threshold=5.00e-07, workers=12) ---
+   S progress: 1/704 (0.1%)
+   S progress: 70/704 (9.9%)
+   S progress: 140/704 (19.9%)
+   S progress: 210/704 (29.8%)
+   S progress: 280/704 (39.8%)
